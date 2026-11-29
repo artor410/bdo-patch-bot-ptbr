@@ -15,7 +15,7 @@ on:
         description: "Fonte (testar-fonte: vai para #bot-logs; publicar-fonte: reposta o mais recente no canal de verdade)"
         type: choice
         default: sea
-        options: [sea, globallab, sa_atualizacao, sa_eventos, sa_loja]
+        options: [sea, globallab, sa_atualizacao, sa_eventos, sa_loja, sea+sa_atualizacao]
 
 permissions:
   contents: write
@@ -66,8 +66,8 @@ jobs:
           case "$COMANDO" in
             rodar)
               if [ "$AGENDA" = "30 * * * *" ]; then python -m bdo_bot rodar --meia-hora; else python -m bdo_bot rodar; fi ;;
-            testar-fonte) python -m bdo_bot testar-fonte "$FONTE" ;;
-            publicar-fonte) python -m bdo_bot testar-fonte "$FONTE" --publicar ;;
+            testar-fonte) python -m bdo_bot testar-fonte ${FONTE//+/ } ;;
+            publicar-fonte) python -m bdo_bot testar-fonte ${FONTE//+/ } --publicar ;;
             testar-vozes) python -m bdo_bot testar-vozes ;;
             glossario-inicial) python -m bdo_bot glossario-inicial 4 ;;
           esac

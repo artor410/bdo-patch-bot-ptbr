@@ -126,19 +126,22 @@ def rodar(meia_hora: bool) -> None:
     _salvar_estado(estado)
 
 
-def testar_fonte(fonte: str, publicar: bool = False) -> None:
-    """Processa de novo o post mais recente da fonte. Nao mexe no estado.
+def testar_fonte(fontes: list[str], publicar: bool = False) -> None:
+    """Processa de novo o post mais recente de cada fonte, na ordem dada e com o mesmo estado
+    (ex.: sea e depois sa_atualizacao testa preview + comparacao). Nao mexe no estado salvo.
     Sem --publicar vai tudo para o #bot-logs; com --publicar vai para o canal de verdade."""
     discord = _discord(tudo_nos_logs=not publicar)
     web = Web()
-    itens = ler_lista(FONTES[fonte].layout, web.texto(FONTES[fonte].url_lista) or "")
-    alvo = next((i for i in itens if classificar(fonte, i.titulo) is not None), None)
-    if alvo is None:
-        sys.exit(f"não achei posts que o bot postaria em {fonte} (site em manutenção?)")
-    log.info("testando com: %s", alvo.titulo)
-    estado = {"vistos": {fonte: [i.post_id for i in itens if i.post_id != alvo.post_id]}, "previews": []}
+    estado: dict = {"vistos": {}, "previews": []}
+    for fonte in fontes:
+        itens = ler_lista(FONTES[fonte].layout, web.texto(FONTES[fonte].url_lista) or "")
+        alvo = next((i for i in itens if classificar(fonte, i.titulo) is not None), None)
+        if alvo is None:
+            sys.exit(f"não achei posts que o bot postaria em {fonte} (site em manutenção?)")
+        log.info("testando %s com: %s", fonte, alvo.titulo)
+        estado["vistos"][fonte] = [i.post_id for i in itens if i.post_id != alvo.post_id]
     bot = _montar_bot(estado, discord)
-    bot.rodar([fonte])
+    bot.rodar(fontes)
     _avisar(discord, {}, bot)
     if bot.termos_novos:
         log.info("termos que seriam sugeridos: %s", bot.termos_novos)
@@ -228,7 +231,7 @@ def main(argv: list[str] | None = None) -> None:
     r = sub.add_parser("rodar")
     r.add_argument("--meia-hora", action="store_true")
     t = sub.add_parser("testar-fonte")
-    t.add_argument("fonte", choices=list(FONTES))
+    t.add_argument("fonte", nargs="+", choices=list(FONTES))
     t.add_argument("--publicar", action="store_true")
     sub.add_parser("testar-vozes")
     sub.add_parser("mensagem")
