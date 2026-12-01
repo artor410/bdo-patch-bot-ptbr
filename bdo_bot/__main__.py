@@ -228,10 +228,8 @@ def testar_webhooks() -> None:
                                   if info else f"❌ `{nome}`: HTTP {r.status_code}")
                 except httpx.HTTPError as e:
                     linhas.append(f"❌ `{nome}`: {e}")
-    texto = "
-".join(linhas) or "nenhum webhook configurado"
-    log.info("
-%s", texto)
+    texto = "\n".join(linhas) or "nenhum webhook configurado"
+    log.info("\n%s", texto)
     _discord().enviar("logs", [{"title": "🔌 Teste dos webhooks", "description": texto, "color": COR["lembrete"]}])
 
 
