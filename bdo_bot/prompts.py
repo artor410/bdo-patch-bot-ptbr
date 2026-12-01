@@ -119,7 +119,11 @@ TAREFA: o texto abaixo é um evento do site oficial do SA (já em português). R
   Se o post diz "antes da manutenção" de uma quinta, use 03:00 dessa quinta. Se não tem hora, use 23:59.
   Se há vários prazos, use o fim da participação no evento (não o prazo de resgate).
   Se o evento é permanente ou não tem fim, devolva "".
-- {_ROTEIRO} Entre 130 e 220 palavras (cerca de 1 minuto): o que é, o que fazer, o que ganha e até quando.
+- {_ROTEIRO} Entre 150 e 260 palavras (1 a 2 minutos). É um GUIA FALADO do evento, para quem vai
+  fazer sem ler o post: 1) o objetivo do evento em uma frase; 2) o passo a passo para concluir, na ordem,
+  com os detalhes práticos que o post dá (onde ir, NPC, chefe, quantidade, tempo de jogo, menu onde resgatar,
+  código de cupom soletrado se houver); 3) o que se ganha; 4) até quando vale e o prazo de resgate se for
+  diferente. Não repita o título nem descreva o post ("o post diz..."); fale direto com o jogador.
 
 TEXTO DO EVENTO:
 {_corta(texto)}
