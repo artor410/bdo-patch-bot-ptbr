@@ -211,6 +211,30 @@ def glossario_inicial(semanas: int) -> None:
     _pr_termos(discord, novos, agora_utc())
 
 
+def testar_webhooks() -> None:
+    """Confere cada webhook sem postar nada nos canais publicos; o relatorio vai para o #bot-logs."""
+    import httpx
+
+    linhas = []
+    for c in ("patch", "eventos", "loja"):
+        for origem in ("", "_GUILD"):
+            nome = f"DISCORD_WEBHOOK_{c.upper()}{origem}"
+            for url in _webhooks(nome):
+                try:
+                    r = httpx.get(url, timeout=20)
+                    info = r.json() if r.status_code == 200 else {}
+                    linhas.append(f"{'✅' if info else '❌'} `{nome}`: webhook **{info.get('name', '?')}** "
+                                  f"(canal <#{info.get('channel_id', '?')}>, servidor {info.get('guild_id', '?')})"
+                                  if info else f"❌ `{nome}`: HTTP {r.status_code}")
+                except httpx.HTTPError as e:
+                    linhas.append(f"❌ `{nome}`: {e}")
+    texto = "
+".join(linhas) or "nenhum webhook configurado"
+    log.info("
+%s", texto)
+    _discord().enviar("logs", [{"title": "🔌 Teste dos webhooks", "description": texto, "color": COR["lembrete"]}])
+
+
 def mensagem() -> None:
     """Mensagem manual do dono. Le tudo de variaveis de ambiente (nada passa pelo shell)."""
     canal = os.environ.get("MSG_CANAL", "")
@@ -233,6 +257,7 @@ def main(argv: list[str] | None = None) -> None:
     t.add_argument("--publicar", action="store_true")
     sub.add_parser("testar-vozes")
     sub.add_parser("mensagem")
+    sub.add_parser("testar-webhooks")
     g = sub.add_parser("glossario-inicial")
     g.add_argument("semanas", type=int, nargs="?", default=4)
     a = p.parse_args(argv)
@@ -242,6 +267,8 @@ def main(argv: list[str] | None = None) -> None:
         testar_fonte(a.fonte, a.publicar)
     elif a.comando == "testar-vozes":
         testar_vozes()
+    elif a.comando == "testar-webhooks":
+        testar_webhooks()
     elif a.comando == "mensagem":
         mensagem()
     else:
