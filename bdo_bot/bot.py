@@ -11,7 +11,7 @@ from .discord import ErroEnvio
 from .ia import IAIndisponivel
 from .fontes import FONTES, URL_LISTA_KR, Tipo, classificar, e_patch_kr
 from .formatos import (BRASILIA, COR, embeds_comparacao, embeds_evento, embeds_hotfix, embeds_loja,
-                       embeds_patch, fim_do_evento, lembrete)
+                       embeds_patch, fim_do_evento, lembrete, lembretes_juntos)
 from .glossario import Glossario, Termo
 from .paginas import Detalhe, ItemLista, ler_detalhe, ler_lista
 from .texto import candidatas_imagem, html_para_texto, tamanho_imagem
@@ -309,13 +309,24 @@ class Bot:
             }
 
     def lembretes(self) -> None:
+        """Avisa ~24h antes do fim. Varios eventos na mesma checagem saem numa mensagem so."""
+        vencendo = []
         for post_id, ev in list(self.estado["eventos"].items()):
             fim = datetime.fromisoformat(ev["fim"])
             if fim <= self.agora:
                 del self.estado["eventos"][post_id]
             elif not ev.get("lembrado") and fim - self.agora <= timedelta(hours=24):
-                self.discord.enviar("eventos", [lembrete(ev["titulo"], ev["url"], fim)])
-                ev["lembrado"] = True
+                vencendo.append((ev, fim))
+        if not vencendo:
+            return
+        if len(vencendo) == 1:
+            ev, fim = vencendo[0]
+            embeds = [lembrete(ev["titulo"], ev["url"], fim)]
+        else:
+            embeds = [lembretes_juntos([(ev["titulo"], ev["url"], fim) for ev, fim in sorted(vencendo, key=lambda x: x[1])])]
+        self.discord.enviar("eventos", embeds)
+        for ev, _ in vencendo:
+            ev["lembrado"] = True
 
 
 def agora_utc() -> datetime:

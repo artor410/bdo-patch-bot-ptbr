@@ -397,3 +397,20 @@ def test_evento_permanente_recente_sem_data_de_fim_ainda_e_anunciado():
     bot = _evento_unico(AGORA - timedelta(days=2), IA(fim_evento=""))
     bot.rodar(["sa_eventos"])
     assert len(bot.discord.envios) == 1
+
+
+def test_lembretes_do_mesmo_horario_saem_numa_mensagem_so():
+    fim = AGORA + timedelta(hours=20)
+    estado = {"eventos": {
+        "50": {"titulo": "Banquete", "url": "https://u/50", "fim": fim.isoformat(), "lembrado": False},
+        "52": {"titulo": "Arena", "url": "https://u/52", "fim": fim.isoformat(), "lembrado": False},
+        "53": {"titulo": "Longe", "url": "https://u/53", "fim": (AGORA + timedelta(days=5)).isoformat(),
+               "lembrado": False}}}
+    bot, _ = montar({}, estado)
+    bot.lembretes()
+    assert len(bot.discord.envios) == 1
+    canal, embeds, _ = bot.discord.envios[0]
+    d = embeds[0]["description"]
+    assert canal == "eventos" and "Acabam em breve" in embeds[0]["title"]
+    assert "[Banquete](https://u/50)" in d and "[Arena](https://u/52)" in d and "Longe" not in d
+    assert f"<t:{int(fim.timestamp())}:R>" in d

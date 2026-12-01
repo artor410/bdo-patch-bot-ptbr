@@ -138,3 +138,12 @@ def lembrete(titulo: str, url: str, fim: datetime) -> dict:
         "description": f"Termina {_ts(fim, 'R')} ({_ts(fim, 'F')}). Corre se ainda não completou!",
         "color": COR["lembrete"],
     }
+
+
+def lembretes_juntos(eventos: list[tuple[str, str, datetime]]) -> dict:
+    linhas = [f"• [{titulo}]({url}): termina {_ts(fim, 'R')} ({_ts(fim, 'f')})" for titulo, url, fim in eventos]
+    return {
+        "title": f"⏳ Acabam em breve ({len(eventos)} eventos)",
+        "description": "\n".join(linhas) + "\n\nCorre se ainda não completou!",
+        "color": COR["lembrete"],
+    }
