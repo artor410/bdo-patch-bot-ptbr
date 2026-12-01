@@ -44,12 +44,10 @@ def _webhooks(env: str) -> list[str]:
 
 
 def _discord(tudo_nos_logs: bool = False) -> Discord:
-    canais = {
-        "patch": _webhooks("DISCORD_WEBHOOK_PATCH"),
-        "eventos": _webhooks("DISCORD_WEBHOOK_EVENTOS"),
-        "loja": _webhooks("DISCORD_WEBHOOK_LOJA"),
-        "logs": _webhooks("DISCORD_WEBHOOK_LOGS"),
-    }
+    # cada canal publico posta no servidor do bot e, se configurado, direto na guild (*_GUILD)
+    canais = {c: _webhooks(f"DISCORD_WEBHOOK_{c.upper()}") + _webhooks(f"DISCORD_WEBHOOK_{c.upper()}_GUILD")
+              for c in ("patch", "eventos", "loja")}
+    canais["logs"] = _webhooks("DISCORD_WEBHOOK_LOGS")
     if tudo_nos_logs:
         canais = {c: canais["logs"] for c in canais}
     return Discord(canais, token_bot=os.environ.get("DISCORD_BOT_TOKEN", ""))

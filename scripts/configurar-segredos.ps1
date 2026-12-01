@@ -17,7 +17,15 @@ $Segredos = @(
     @{ Nome = 'DISCORD_WEBHOOK_LOJA'; Como = @(
         'Mesmo lugar: abra o webhook "Loja de Perolas" e clique em "Copiar URL do webhook".') },
     @{ Nome = 'DISCORD_WEBHOOK_LOGS'; Como = @(
-        'Mesmo lugar: abra o webhook "Bot Logs" e clique em "Copiar URL do webhook".') }
+        'Mesmo lugar: abra o webhook "Bot Logs" e clique em "Copiar URL do webhook".') },
+    # opcionais: postar tambem direto no servidor da guild (cada webhook com a sua foto)
+    @{ Nome = 'DISCORD_WEBHOOK_PATCH_GUILD'; Como = @(
+        '(Opcional) Servidor da GUILD > canal que recebe os patches > Editar canal > Integracoes > Webhooks.',
+        'Abra o webhook que voce criou para patches e clique em "Copiar URL do webhook".') },
+    @{ Nome = 'DISCORD_WEBHOOK_EVENTOS_GUILD'; Como = @(
+        '(Opcional) Guild: webhook do canal de eventos. Copiar URL do webhook.') },
+    @{ Nome = 'DISCORD_WEBHOOK_LOJA_GUILD'; Como = @(
+        '(Opcional) Guild: webhook do canal da Loja de Perolas. Copiar URL do webhook.') }
 )
 
 Write-Host ''

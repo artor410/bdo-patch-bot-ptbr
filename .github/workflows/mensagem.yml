@@ -44,8 +44,11 @@ jobs:
       - name: Enviar
         env:
           DISCORD_WEBHOOK_PATCH: ${{ secrets.DISCORD_WEBHOOK_PATCH }}
+          DISCORD_WEBHOOK_PATCH_GUILD: ${{ secrets.DISCORD_WEBHOOK_PATCH_GUILD }}
           DISCORD_WEBHOOK_EVENTOS: ${{ secrets.DISCORD_WEBHOOK_EVENTOS }}
+          DISCORD_WEBHOOK_EVENTOS_GUILD: ${{ secrets.DISCORD_WEBHOOK_EVENTOS_GUILD }}
           DISCORD_WEBHOOK_LOJA: ${{ secrets.DISCORD_WEBHOOK_LOJA }}
+          DISCORD_WEBHOOK_LOJA_GUILD: ${{ secrets.DISCORD_WEBHOOK_LOJA_GUILD }}
           DISCORD_WEBHOOK_LOGS: ${{ secrets.DISCORD_WEBHOOK_LOGS }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           # o texto vai por variavel de ambiente, nunca colado no comando (evita injecao no shell)
