@@ -93,13 +93,14 @@ SCHEMA_EVENTO = {
     "properties": {
         "titulo": _STR,
         "resumo": _STR,
+        "objetivo": _STR,
         "como_participar": _LISTA,
         "recompensas": _LISTA,
         "periodo": _STR,
         "fim_brasilia": _STR,
         "roteiro_audio": _STR,
     },
-    "required": ["titulo", "resumo", "como_participar", "recompensas", "periodo", "fim_brasilia", "roteiro_audio"],
+    "required": ["titulo", "resumo", "objetivo", "como_participar", "recompensas", "periodo", "fim_brasilia", "roteiro_audio"],
 }
 
 
@@ -112,6 +113,7 @@ def evento(texto: str, termos: list[Termo], tem_imagens: bool) -> str:
 TAREFA: o texto abaixo é um evento do site oficial do SA (já em português). Resuma para o Discord.{extra}
 - titulo: nome do evento.
 - resumo: 1 ou 2 frases sobre o que é o evento.
+- objetivo: em 1 frase, o que é preciso fazer para concluir o evento (ex.: "Derrotar 10 chefes do mundo e resgatar no menu Desafios (Y).").
 - como_participar: passos curtos do que fazer para completar o evento.
 - recompensas: as principais recompensas (com quantidades).
 - periodo: o período por extenso como no post (ex.: "19/11 após a manutenção até 02/12 às 23:59").

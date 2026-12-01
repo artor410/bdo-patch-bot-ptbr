@@ -79,6 +79,8 @@ def embeds_patch(r: dict, cabecalho: str, url: str, imagem: str, rodape: str, co
 
 def embeds_evento(r: dict, url: str, imagem: str, fim: datetime | None) -> list[dict]:
     partes = [r.get("resumo", "").strip()]
+    if (r.get("objetivo") or "").strip():
+        partes.append(f"🎯 **Objetivo:** {r['objetivo'].strip()}")
     if fim:
         partes.append(f"⏰ **Termina:** {_ts(fim, 'F')} ({_ts(fim, 'R')})")
     elif r.get("periodo"):

@@ -50,3 +50,11 @@ def test_lembrete_e_curto_e_tem_contagem():
     e = lembrete("Salve o Banquete", "https://ev", fim)
     assert "Salve o Banquete" in e["title"]
     assert f"<t:{int(fim.timestamp())}:R>" in e["description"]
+
+
+def test_embed_evento_mostra_o_objetivo_logo_depois_do_resumo():
+    r = {"titulo": "Banquete", "resumo": "Evento de caça.", "objetivo": "Derrotar 10 chefes do mundo.",
+         "como_participar": ["a"], "recompensas": ["b"], "periodo": "", "fim_brasilia": ""}
+    d = embeds_evento(r, url="https://ev", imagem="", fim=None)[0]["description"]
+    assert "🎯 **Objetivo:** Derrotar 10 chefes do mundo." in d
+    assert d.index("Evento de caça.") < d.index("Objetivo") < d.index("Como participar")
