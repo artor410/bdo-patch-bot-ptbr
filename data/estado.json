@@ -46,23 +46,11 @@
    "titulo": "Presentes de Boas-vindas!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8888&countryType=pt-BR"
   },
-  "8889": {
-   "fim": "2026-12-03T02:59:00+00:00",
-   "lembrado": true,
-   "titulo": "[Mês de Shakatu] 1 Chefe. 3 Pacotes.",
-   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8889&countryType=pt-BR"
-  },
   "8890": {
    "fim": "2026-12-03T06:00:00+00:00",
    "lembrado": true,
    "titulo": "[Mês de Shakatu] Aumento da Febre de Agris",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8890&countryType=pt-BR"
-  },
-  "8894": {
-   "fim": "2026-12-03T02:59:00+00:00",
-   "lembrado": true,
-   "titulo": "[Mês de Shakatu] Recompensas pelo Esforço",
-   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8894&countryType=pt-BR"
   },
   "8902": {
    "fim": "2026-12-03T06:00:00+00:00",
@@ -101,7 +89,13 @@
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8935&countryType=pt-BR"
   }
  },
- "previews": [],
+ "previews": [
+  {
+   "id": "34820",
+   "publicado": "2026-12-03T03:00:00+00:00",
+   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=34820"
+  }
+ ],
  "tentativas": {},
  "termos_propostos": [],
  "vistos": {
@@ -185,7 +179,9 @@
    "8933",
    "8934",
    "8935",
-   "5637"
+   "5637",
+   "4840",
+   "4759"
   ],
   "sa_loja": [
    "8918",
@@ -238,7 +234,8 @@
    "19844",
    "19833",
    "19820",
-   "34786"
+   "34786",
+   "34820"
   ]
  }
 }
