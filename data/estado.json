@@ -57,6 +57,18 @@
    "lembrado": false,
    "titulo": "Recompensas de Login Pré-Banquete!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8953&countryType=pt-BR"
+  },
+  "8954": {
+   "fim": "2026-12-10T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "[Arena Solare] Final da Temporada!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8954&countryType=pt-BR"
+  },
+  "8956": {
+   "fim": "2026-12-17T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Renovação da Residência para o Ano-Novo",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8956&countryType=pt-BR"
   }
  },
  "previews": [
@@ -200,7 +212,9 @@
    "3989",
    "3504",
    "4600",
-   "8953"
+   "8953",
+   "8954",
+   "8956"
   ],
   "sa_loja": [
    "8918",
