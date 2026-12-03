@@ -16,11 +16,12 @@ API = "https://generativelanguage.googleapis.com/v1beta/models"
 # Do melhor para o mais "barato" em cota. Trocavel pela variavel GEMINI_MODELOS (separados por virgula).
 # O hydrogen traduz melhor, mas vive ocupado (503): os modelos de INSISTIR ganham mais tentativas
 # antes de o bot cair no Flash.
-MODELOS_PADRAO = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite",
-                  "gemini-3.1-flash-lite"]
+# Sem flash-lite: traduz mal (deixa nomes em coreano e ignora o glossario). Se todos estiverem
+# ocupados, o post nao e marcado como visto e sai na proxima execucao.
+MODELOS_PADRAO = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash"]
 INSISTIR = {"gemini-4-hydrogen"}
 TENTATIVAS_INSISTENTE = 4  # esperas de 20s, 40s e 60s entre elas
-MODELOS_TTS_PADRAO = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+MODELOS_TTS_PADRAO = ["gemini-3.8-flash-tts"]
 
 
 class IAIndisponivel(RuntimeError):

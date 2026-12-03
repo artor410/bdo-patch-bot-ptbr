@@ -135,3 +135,8 @@ def test_modelo_insistente_espera_cada_vez_mais_entre_tentativas(monkeypatch):
 def test_modelo_padrao_e_o_hydrogen_com_o_flash_de_reserva():
     ia = Gemini("K")
     assert ia.modelos[0] == "gemini-4-hydrogen" and any("flash" in m for m in ia.modelos[1:])
+
+
+def test_flash_lite_nunca_e_usado():
+    from bdo_bot.ia import MODELOS_PADRAO, MODELOS_TTS_PADRAO
+    assert not [m for m in MODELOS_PADRAO + MODELOS_TTS_PADRAO if "lite" in m]
