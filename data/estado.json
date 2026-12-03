@@ -51,17 +51,66 @@
    "lembrado": false,
    "titulo": "Recompensas de Login de Dezembro",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8935&countryType=pt-BR"
+  },
+  "8953": {
+   "fim": "2026-12-18T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "Recompensas de Login Pré-Banquete!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8953&countryType=pt-BR"
   }
  },
  "previews": [
   {
    "id": "34820",
    "publicado": "2026-12-03T03:00:00+00:00",
-   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=34820"
+   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=34820",
+   "usado": true
   }
  ],
  "tentativas": {},
- "termos_propostos": [],
+ "termos_propostos": [
+  "레미타롱솜의 동동 램프",
+  "걸작 : 레미타롱솜의 동동 램프",
+  "노스토스의 별",
+  "걸작 : 노스토스의 별",
+  "보물 도감",
+  "황금빛 보답 인장",
+  "보답의 인장",
+  "금돼지왕",
+  "어둑시니",
+  "바리",
+  "죽엽군장",
+  "산군",
+  "구미호",
+  "이무기",
+  "어둑시니의 혼",
+  "육혼",
+  "범창귀",
+  "사역귀",
+  "모험일지",
+  "모험 일지 책장",
+  "아침의 나라 설화일지",
+  "솔라레의 창",
+  "까마귀의 둥지",
+  "파트리지오",
+  "라발라",
+  "워커홀릭 의상",
+  "어둠의 틈",
+  "개량형 둔갑서",
+  "기하",
+  "함신",
+  "금강주",
+  "가문 파견 보관함",
+  "가문 파견",
+  "에메시아 내성",
+  "에다나 방어구",
+  "사건의 지평선",
+  "전장의 증표",
+  "금괴 상자",
+  "스티커 ui",
+  "모험가 캠프"
+ ],
+ "ultimo_patch_sa": "2026-12-03T06:00:00+00:00",
  "vistos": {
   "globallab": [
    "20086",
@@ -116,7 +165,8 @@
    "8560",
    "8539",
    "8511",
-   "8937"
+   "8937",
+   "8950"
   ],
   "sa_eventos": [
    "5644",
@@ -145,7 +195,12 @@
    "8935",
    "5637",
    "4840",
-   "4759"
+   "4759",
+   "3988",
+   "3989",
+   "3504",
+   "4600",
+   "8953"
   ],
   "sa_loja": [
    "8918",
@@ -171,7 +226,8 @@
    "8388",
    "8367",
    "8319",
-   "8289"
+   "8289",
+   "8952"
   ],
   "sea": [
    "34780",
