@@ -98,3 +98,43 @@ def test_discord_falha_total_levanta_erro_mas_falha_parcial_nao():
 def test_discord_sem_webhook_configurado_nao_quebra():
     d = Discord({"patch": []}, http=httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(500))))
     d.enviar("patch", [{"title": "t"}])
+
+
+def test_patch_tenta_o_modelo_dos_patches_antes_e_cai_no_flash_se_ocupado():
+    chamados = []
+
+    def tratar(req):
+        chamados.append(req.url.path.split("/")[-1].split(":")[0])
+        if "hydrogen" in req.url.path:
+            return httpx.Response(503)
+        return httpx.Response(200, json=resposta_gemini({"ok": 1}))
+
+    ia = Gemini("K", modelos=["flash"], modelos_patch=["hydrogen"], espera=0,
+                http=httpx.Client(transport=httpx.MockTransport(tratar)))
+    assert ia.json("patch", {}, patch=True) == {"ok": 1}
+    assert chamados == ["hydrogen"] * 4 + ["flash"]
+    chamados.clear()
+    ia.json("evento", {})
+    assert chamados == ["flash"]
+
+
+def test_modelo_dos_patches_ganha_mais_tentativas_com_espera_crescente():
+    chamados, esperas = [], []
+
+    def tratar(req):
+        chamados.append(req.url.path)
+        if len(chamados) <= 3:
+            return httpx.Response(503)
+        return httpx.Response(200, json=resposta_gemini({"de": "hydrogen"}))
+
+    ia = Gemini("K", modelos=["flash"], modelos_patch=["hydrogen"], espera=20,
+                http=httpx.Client(transport=httpx.MockTransport(tratar)))
+    import bdo_bot.ia as modulo
+    original = modulo.time.sleep
+    modulo.time.sleep = esperas.append
+    try:
+        assert ia.json("patch", {}, patch=True) == {"de": "hydrogen"}
+    finally:
+        modulo.time.sleep = original
+    assert all("hydrogen" in c for c in chamados) and len(chamados) == 4
+    assert esperas == [20, 40, 60]

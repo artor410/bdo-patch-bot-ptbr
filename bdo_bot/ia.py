@@ -15,6 +15,10 @@ API = "https://generativelanguage.googleapis.com/v1beta/models"
 
 # Do melhor para o mais "barato" em cota. Trocavel pela variavel GEMINI_MODELOS (separados por virgula).
 MODELOS_PADRAO = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+# Patches tentam estes antes (melhor traducao); se estiverem ocupados, caem nos MODELOS_PADRAO.
+# Trocavel pela variavel GEMINI_MODELOS_PATCH.
+MODELOS_PATCH_PADRAO = ["gemini-4-hydrogen"]
+TENTATIVAS_PATCH = 4  # esperas de 20s, 40s e 60s entre elas
 MODELOS_TTS_PADRAO = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
 
 
@@ -24,9 +28,10 @@ class IAIndisponivel(RuntimeError):
 
 class Gemini:
     def __init__(self, chave: str, modelos: list[str] | None = None, http: httpx.Client | None = None,
-                 espera: float = 20.0):
+                 espera: float = 20.0, modelos_patch: list[str] | None = None):
         self.chave = chave
         self.modelos = modelos or MODELOS_PADRAO
+        self.modelos_patch = modelos_patch if modelos_patch is not None else []
         self.http = http or httpx.Client(timeout=300)
         self.espera = espera
 
@@ -40,7 +45,9 @@ class Gemini:
     def _tentar(self, modelos: list[str], corpo: dict) -> dict:
         erros = []
         for modelo in modelos:
-            for tentativa in range(2):
+            # o modelo dos patches vive ocupado (503): insiste mais antes de cair no Flash
+            tentativas = TENTATIVAS_PATCH if modelo in self.modelos_patch else 2
+            for tentativa in range(tentativas):
                 try:
                     return self._post(modelo, corpo)
                 except (httpx.HTTPStatusError, httpx.TransportError) as e:
@@ -49,12 +56,12 @@ class Gemini:
                     log.warning("Gemini %s falhou (%s)", modelo, str(e)[:200])
                     if status in (400, 401, 403, 404):
                         break  # pedido ou modelo invalido: tenta o proximo modelo
-                    if tentativa == 0 and self.espera:
-                        time.sleep(self.espera)
+                    if tentativa < tentativas - 1 and self.espera:
+                        time.sleep(self.espera * (tentativa + 1))
         raise IAIndisponivel("; ".join(erros) or "nenhum modelo configurado")
 
     def json(self, prompt: str, schema: dict, imagens: list[tuple[bytes, str]] | None = None,
-             temperatura: float = 0.3) -> dict:
+             temperatura: float = 0.3, patch: bool = False) -> dict:
         partes: list[dict] = [{"text": prompt}]
         for dados, mime in imagens or []:
             partes.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(dados).decode()}})
@@ -66,7 +73,8 @@ class Gemini:
                 "temperature": temperatura,
             },
         }
-        resposta = self._tentar(self.modelos, corpo)
+        modelos = [*self.modelos_patch, *self.modelos] if patch else self.modelos
+        resposta = self._tentar(list(dict.fromkeys(modelos)), corpo)
         try:
             texto = "".join(p.get("text", "") for p in resposta["candidates"][0]["content"]["parts"])
             return json.loads(texto)
