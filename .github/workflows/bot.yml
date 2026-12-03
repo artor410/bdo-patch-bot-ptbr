@@ -16,6 +16,10 @@ on:
         type: choice
         default: sea
         options: [sea, globallab, sa_atualizacao, sa_eventos, sa_loja, sea+sa_atualizacao]
+      modelos:
+        description: "Modelos do Gemini só nesta execução, separados por vírgula (vazio = o padrão)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -60,7 +64,7 @@ jobs:
           DISCORD_WEBHOOK_LOGS: ${{ secrets.DISCORD_WEBHOOK_LOGS }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           TTS_VOZ: ${{ vars.TTS_VOZ }}
-          GEMINI_MODELOS: ${{ vars.GEMINI_MODELOS }}
+          GEMINI_MODELOS: ${{ inputs.modelos || vars.GEMINI_MODELOS }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COMANDO: ${{ inputs.comando || 'rodar' }}
           FONTE: ${{ inputs.fonte }}
