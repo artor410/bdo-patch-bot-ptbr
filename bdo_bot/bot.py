@@ -194,6 +194,12 @@ class Bot:
         imagens = self._imagens(det.corpo_html, evento=False)
         prompt = prompts.patch(texto, idioma, contexto, termos, self.itens(texto, lingua))
         r = self.ia.json(prompt, prompts.SCHEMA_PATCH, imagens)
+        import json as _j  # [DEBUG-hy01]
+        _saida = _j.dumps(r, ensure_ascii=False)  # [DEBUG-hy01]
+        log.info("[DEBUG-hy01] imagens=%d hangul=%d fora_do_pt=%s", len(imagens),  # [DEBUG-hy01]
+                 sum("가" <= c <= "힣" for c in _saida), _fora_do_portugues(r))  # [DEBUG-hy01]
+        log.info("[DEBUG-hy01] glossario: %s", [(t.ko or t.en, t.pt, t.pt in _saida) for t in termos])  # [DEBUG-hy01]
+        log.info("[DEBUG-hy01] saida: %s", _saida[:6000])  # [DEBUG-hy01]
         if _fora_do_portugues(r):
             # alguns modelos menores resumem sem traduzir: pede de novo, mais firme
             r = self.ia.json(prompt + prompts.INSISTE_PORTUGUES, prompts.SCHEMA_PATCH, imagens)
