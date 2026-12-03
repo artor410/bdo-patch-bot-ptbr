@@ -414,3 +414,21 @@ def test_lembretes_do_mesmo_horario_saem_numa_mensagem_so():
     assert canal == "eventos" and "Acabam em breve" in embeds[0]["title"]
     assert "[Banquete](https://u/50)" in d and "[Arena](https://u/52)" in d and "Longe" not in d
     assert f"<t:{int(fim.timestamp())}:R>" in d
+
+
+def test_coreano_entre_parenteses_some_do_post():
+    class IAParenteses(IA):
+        def json(self, prompt, schema, imagens=None, temperatura=0.3):
+            r = super().json(prompt, schema, imagens, temperatura)
+            if "destaques" in schema["properties"]:
+                r = {"titulo_curto": "Abismo", "roteiro_audio": "Cristal de Sabor (풍미의 결정) novo",
+                     "destaques": ["Cristal de Sabor (풍미의 결정) e Bari (바리), Tigela (Atanis's Bowl)"],
+                     "secoes": [{"nome": "Itens", "itens": ["Pote (풍요를 담은 사료 단지): Alquimia"]}]}
+            return r
+
+    bot, _ = montar(_post_global_lab(), {"vistos": {"globallab": []}}, IAParenteses())
+    bot.rodar(["globallab"])
+    texto = str(bot.discord.envios)
+    assert "Cristal de Sabor e Bari, Tigela (Atanis's Bowl)" in texto
+    assert "Pote: Alquimia" in texto
+    assert not any("가" <= c <= "힣" for c in texto)

@@ -54,9 +54,12 @@ class Glossario:
 
     def relevantes(self, texto: str) -> list[Termo]:
         baixo = texto.lower()
+        # num texto coreano, termo sem o nome em coreano nao tem como ser achado: vai para a IA casar sozinha
+        coreano = any("가" <= c <= "힣" for c in texto)
         return [
             t for t in self.termos
             if (t.ko and t.ko in texto) or (t.en and _contem_palavra(baixo, t.en.lower())) or (t.pt and t.pt.lower() in baixo)
+            or (coreano and not t.ko)
         ]
 
     def _chaves(self) -> set[str]:

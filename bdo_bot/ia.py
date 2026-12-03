@@ -50,9 +50,7 @@ class Gemini:
             tentativas = TENTATIVAS_INSISTENTE if modelo in self.insistir else 2
             for tentativa in range(tentativas):
                 try:
-                    resposta = self._post(modelo, corpo)
-                    log.info("[DEBUG-hy01] respondeu: %s", modelo)
-                    return resposta
+                    return self._post(modelo, corpo)
                 except (httpx.HTTPStatusError, httpx.TransportError) as e:
                     status = getattr(getattr(e, "response", None), "status_code", 0)
                     erros.append(str(e)[:200])

@@ -13,7 +13,8 @@ Regras:
   regiões e sistemas. Nunca traduza literalmente um termo que está no glossário
   (ex.: "Ranger" / "레인저" é "Caçadora", não "guarda florestal").
 - Se um nome próprio não está no glossário e você não tem certeza do nome oficial no SA,
-  traduza e mantenha o original entre parênteses: "Abismo dos Imortais (Pit of the Undying)".
+  traduza e mantenha o original em INGLÊS entre parênteses: "Abismo dos Imortais (Pit of the Undying)".
+  Nunca escreva coreano (hangul) na resposta, nem entre parênteses.
 - Siglas e gírias da comunidade (AP, DP, PEN, TET, PvP, LoML...) ficam como estão.
 - Não invente nada. Números, datas, horários e quantidades exatamente como no original.
 - Ignore saudações, assinaturas e avisos genéricos.
@@ -53,7 +54,7 @@ INSISTE_PORTUGUES = """
 
 ATENÇÃO: sua resposta anterior veio em coreano. Responda SOMENTE em português do Brasil.
 Todos os campos (titulo_curto, destaques, secoes, roteiro_audio) devem estar em português.
-Coreano só é permitido entre parênteses, ao lado de um nome próprio que você traduziu.
+Não escreva coreano (hangul) em lugar nenhum, nem entre parênteses.
 """
 
 SCHEMA_PATCH = {

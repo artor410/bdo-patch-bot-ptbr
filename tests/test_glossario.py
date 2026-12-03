@@ -47,3 +47,14 @@ def test_itens_no_texto_usa_nomes_oficiais_por_id():
     assert ("Advice of Valks (+60)", "Conselho de Valks (+60)") in achados
     assert ("Cron Stone", "Pedra Cron") in achados
     assert all(o != "Beer" for o, _ in achados)
+
+
+def test_texto_coreano_leva_tambem_os_termos_sem_coreano():
+    # o bot nao consegue achar "Golden Pig" num texto coreano: manda para a IA casar sozinha
+    g = Glossario([
+        Termo(ko="레인저", en="Ranger", pt="Caçadora"),
+        Termo(ko="크론석", en="Cron Stone", pt="Pedra Cron"),
+        Termo(en="Golden Pig", pt="Porco Dourado"),
+    ])
+    assert [t.pt for t in g.relevantes("황금 돼지 왕 레인저")] == ["Caçadora", "Porco Dourado"]
+    assert g.relevantes("ranger changes") == [g.termos[0]]

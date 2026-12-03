@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import re
 from datetime import datetime, timedelta, timezone
 from typing import Callable
 
@@ -35,6 +36,20 @@ def _fora_do_portugues(r: dict) -> bool:
     letras = sum(c.isalpha() for c in texto)
     hangul = sum("가" <= c <= "힣" for c in texto)
     return letras > 0 and hangul / letras > 0.15
+
+
+_PARENTESE_COREANO = re.compile(r"\s*\([^()]*[가-힣][^()]*\)")
+
+
+def _sem_coreano_entre_parenteses(valor):
+    """A IA as vezes poe o nome original em coreano entre parenteses; o leitor do SA nao precisa dele."""
+    if isinstance(valor, str):
+        return _PARENTESE_COREANO.sub("", valor)
+    if isinstance(valor, list):
+        return [_sem_coreano_entre_parenteses(v) for v in valor]
+    if isinstance(valor, dict):
+        return {k: _sem_coreano_entre_parenteses(v) for k, v in valor.items()}
+    return valor
 
 
 def _mime(dados: bytes) -> str:
@@ -141,6 +156,9 @@ class Bot:
                 saida.append((dados, _mime(dados)))
         return saida
 
+    def _perguntar(self, prompt: str, schema: dict, imagens=None) -> dict:
+        return _sem_coreano_entre_parenteses(self.ia.json(prompt, schema, imagens))
+
     def _falar(self, roteiro: str) -> tuple[str, bytes] | None:
         if not (roteiro or "").strip():
             return None
@@ -167,12 +185,12 @@ class Bot:
         elif tipo == Tipo.PATCH_SA:
             self._patch_sa(item, det, texto, termos)
         elif tipo == Tipo.HOTFIX_SA:
-            r = self.ia.json(prompts.hotfix(texto, termos), prompts.SCHEMA_HOTFIX)
+            r = self._perguntar(prompts.hotfix(texto, termos), prompts.SCHEMA_HOTFIX)
             self.discord.enviar("patch", embeds_hotfix(r, det.titulo or item.titulo, item.url))
         elif tipo == Tipo.EVENTO_SA:
             self._evento(item, det, texto, termos)
         elif tipo == Tipo.LOJA_SA:
-            r = self.ia.json(prompts.loja(texto, termos), prompts.SCHEMA_LOJA)
+            r = self._perguntar(prompts.loja(texto, termos), prompts.SCHEMA_LOJA)
             self.discord.enviar("loja", embeds_loja(r, item.url, item.imagem))
 
     def _patch_estrangeiro(self, tipo: Tipo, item: ItemLista, det: Detalhe, texto: str, termos: list[Termo]):
@@ -193,16 +211,10 @@ class Bot:
             rodape = "Preview via SEA: o SA costuma receber o mesmo patch ~4h depois"
         imagens = self._imagens(det.corpo_html, evento=False)
         prompt = prompts.patch(texto, idioma, contexto, termos, self.itens(texto, lingua))
-        r = self.ia.json(prompt, prompts.SCHEMA_PATCH, imagens)
-        import json as _j  # [DEBUG-hy01]
-        _saida = _j.dumps(r, ensure_ascii=False)  # [DEBUG-hy01]
-        log.info("[DEBUG-hy01] imagens=%d hangul=%d fora_do_pt=%s", len(imagens),  # [DEBUG-hy01]
-                 sum("가" <= c <= "힣" for c in _saida), _fora_do_portugues(r))  # [DEBUG-hy01]
-        log.info("[DEBUG-hy01] glossario: %s", [(t.ko or t.en, t.pt, t.pt in _saida) for t in termos])  # [DEBUG-hy01]
-        log.info("[DEBUG-hy01] saida: %s", _saida[:6000])  # [DEBUG-hy01]
+        r = self._perguntar(prompt, prompts.SCHEMA_PATCH, imagens)
         if _fora_do_portugues(r):
             # alguns modelos menores resumem sem traduzir: pede de novo, mais firme
-            r = self.ia.json(prompt + prompts.INSISTE_PORTUGUES, prompts.SCHEMA_PATCH, imagens)
+            r = self._perguntar(prompt + prompts.INSISTE_PORTUGUES, prompts.SCHEMA_PATCH, imagens)
             if _fora_do_portugues(r):
                 # costuma acontecer quando so o modelo menor esta disponivel: tenta de novo mais tarde
                 raise IAIndisponivel("a IA respondeu em coreano duas vezes; não postei e vou tentar de novo "
@@ -235,13 +247,13 @@ class Bot:
         self.estado["ultimo_patch_sa"] = quando.isoformat()
         if preview is None:
             imagens = self._imagens(det.corpo_html, evento=False)
-            r = self.ia.json(prompts.patch(texto, "português (texto oficial do SA)", "servidor SA", termos, []),
+            r = self._perguntar(prompts.patch(texto, "português (texto oficial do SA)", "servidor SA", termos, []),
                              prompts.SCHEMA_PATCH, imagens)
             embeds = embeds_patch(r, f"🟢 {titulo}", item.url, item.imagem, "Atualização SA", COR["patch_sa"])
             self.discord.enviar("patch", embeds, self._falar(r.get("roteiro_audio", "")))
             return
         termos_sea = list({t: None for t in termos + self.glossario.relevantes(texto_sea)})
-        r = self.ia.json(prompts.comparar(texto, texto_sea, termos_sea), prompts.SCHEMA_COMPARA)
+        r = self._perguntar(prompts.comparar(texto, texto_sea, termos_sea), prompts.SCHEMA_COMPARA)
         anexo = None if r.get("conteudo_igual") else self._falar(r.get("roteiro_audio", ""))
         self.discord.enviar("patch", embeds_comparacao(r, titulo, item.url, preview["url"]), anexo)
         preview["usado"] = True
@@ -293,7 +305,7 @@ class Bot:
             log.info("evento antigo ignorado: %s", item.titulo)
             return
         imagens = self._imagens(det.corpo_html, evento=True)
-        r = self.ia.json(prompts.evento(texto, termos, bool(imagens)), prompts.SCHEMA_EVENTO, imagens)
+        r = self._perguntar(prompts.evento(texto, termos, bool(imagens)), prompts.SCHEMA_EVENTO, imagens)
         fim = fim_do_evento(r.get("fim_brasilia", ""))
         if fim and fim <= self.agora:
             log.info("evento ja encerrado ignorado: %s", item.titulo)
