@@ -499,6 +499,286 @@
       "pt": "Laurau",
       "tipo": "chefe",
       "evidencia": "Notas da Atualização – 05 de novembro de 2026 (qui.): [Semanal] Subjugação de Laurau"
+    },
+    {
+      "ko": "레미타롱솜의 동동 램프",
+      "en": "Remitaronsom's Lumaloft Lamp",
+      "pt": "Lâmpada Flutuante de Remitaronsom",
+      "tipo": "item",
+      "evidencia": "com a \"Lâmpada Flutuante de Remitaronsom\" no Inventário"
+    },
+    {
+      "ko": "걸작 : 레미타롱솜의 동동 램프",
+      "en": "Masterpiece: Remitaronsom's Lumaloft Lamp",
+      "pt": "Obra-Prima: Lâmpada Flutuante de Remitaronsom",
+      "tipo": "item",
+      "evidencia": "Recompensa | Obra-Prima: Lâmpada Flutuante de Remitaronsom"
+    },
+    {
+      "ko": "노스토스의 별",
+      "en": "Star of Nostos",
+      "pt": "Estrela de Nostos",
+      "tipo": "item",
+      "evidencia": "tendo a \"Estrela de Nostos\" em mãos"
+    },
+    {
+      "ko": "걸작 : 노스토스의 별",
+      "en": "Masterpiece: Star of Nostos",
+      "pt": "Obra-Prima: Estrela de Nostos",
+      "tipo": "item",
+      "evidencia": "Recompensa | Obra-Prima: Estrela de Nostos"
+    },
+    {
+      "ko": "보물 도감",
+      "en": "Treasure Codex",
+      "pt": "Guia de Tesouros",
+      "tipo": "sistema",
+      "evidencia": "ao Guia de Tesouros."
+    },
+    {
+      "ko": "황금빛 보답 인장",
+      "en": "Golden Seal",
+      "pt": "Selo de Retribuição Dourada",
+      "tipo": "item",
+      "evidencia": "6 tipos de Selo de Retribuição Dourada foram removidos"
+    },
+    {
+      "ko": "보답의 인장",
+      "en": "Reward Seals",
+      "pt": "Selo da Retribuição",
+      "tipo": "item",
+      "evidencia": "modificados para [Evento] Selo da Retribuição de acordo"
+    },
+    {
+      "ko": "금돼지왕",
+      "en": "Golden Pig King",
+      "pt": "Rei dos Porcos Dourados",
+      "tipo": "chefe",
+      "evidencia": "Rei dos Porcos Dourados › Oh-Duk Shi-Ni"
+    },
+    {
+      "ko": "어둑시니",
+      "en": "Oduksini",
+      "pt": "Oh-Duk Shi-Ni",
+      "tipo": "chefe",
+      "evidencia": "Oh-Duk Shi-Ni › Bha-Ri"
+    },
+    {
+      "ko": "바리",
+      "en": "Bari",
+      "pt": "Bha-Ri",
+      "tipo": "chefe",
+      "evidencia": "Bha-Ri › Líder dos Guerreiros do Bambu"
+    },
+    {
+      "ko": "죽엽군장",
+      "en": "Bamboo Legion Lieutenant",
+      "pt": "Líder dos Guerreiros do Bambu",
+      "tipo": "chefe",
+      "evidencia": "Líder dos Guerreiros do Bambu › San-Gun"
+    },
+    {
+      "ko": "산군",
+      "en": "Sangoon",
+      "pt": "San-Gun",
+      "tipo": "chefe",
+      "evidencia": "San-Gun › Gu-Mi Ho"
+    },
+    {
+      "ko": "구미호",
+      "en": "Gumiho",
+      "pt": "Gu-Mi Ho",
+      "tipo": "chefe",
+      "evidencia": "Gu-Mi Ho › Yi-Mu-Gi"
+    },
+    {
+      "ko": "이무기",
+      "en": "Imoogi",
+      "pt": "Yi-Mu-Gi",
+      "tipo": "chefe",
+      "evidencia": "Yi-Mu-Gi ›"
+    },
+    {
+      "ko": "어둑시니의 혼",
+      "en": "Oduksini's Soul",
+      "pt": "Alma de Oh-Duk Shi-Ni",
+      "tipo": "monstro",
+      "evidencia": "Alma de Oh-Duk Shi-Ni, Yu-Khon e Bhohm Tsang-Gwi"
+    },
+    {
+      "ko": "육혼",
+      "en": "Yukhon",
+      "pt": "Yu-Khon",
+      "tipo": "monstro",
+      "evidencia": "Oh-Duk Shi-Ni, Yu-Khon e Bhohm Tsang-Gwi"
+    },
+    {
+      "ko": "범창귀",
+      "en": "Tiger Changui",
+      "pt": "Bhohm Tsang-Gwi",
+      "tipo": "monstro",
+      "evidencia": "Yu-Khon e Bhohm Tsang-Gwi"
+    },
+    {
+      "ko": "사역귀",
+      "en": "Servile Wraith",
+      "pt": "Demônios Escravos",
+      "tipo": "monstro",
+      "evidencia": "Bha-Ri e dos Demônios Escravos"
+    },
+    {
+      "ko": "모험일지",
+      "en": "Adventure Log",
+      "pt": "Diário de Aventura",
+      "tipo": "sistema",
+      "evidencia": "Unificação do Diário de Aventura"
+    },
+    {
+      "ko": "모험 일지 책장",
+      "en": "Adventure Log Bookshelf",
+      "pt": "Estante de Diário de Aventuras",
+      "tipo": "sistema",
+      "evidencia": "a Estante de Diário de Aventuras, onde é possível"
+    },
+    {
+      "ko": "아침의 나라 설화일지",
+      "en": "Collection of Tales",
+      "pt": "Diário de Contos da Terra do Amanhecer",
+      "tipo": "sistema",
+      "evidencia": "como o Diário de Contos da Terra do Amanhecer."
+    },
+    {
+      "ko": "솔라레의 창",
+      "en": "Arena of Solare",
+      "pt": "Arena Solare",
+      "tipo": "sistema",
+      "evidencia": "[Arena Solare] Final da Temporada!"
+    },
+    {
+      "ko": "까마귀의 둥지",
+      "en": "Crow's Nest",
+      "pt": "Ninho do Corvo",
+      "tipo": "local",
+      "evidencia": "Patrigio no Ninho do Corvo"
+    },
+    {
+      "ko": "파트리지오",
+      "en": "Patrigio",
+      "pt": "Patrigio",
+      "tipo": "npc",
+      "evidencia": "Aceitar com Patrigio no Ninho do Corvo"
+    },
+    {
+      "ko": "라발라",
+      "en": "Lavala",
+      "pt": "Lavala",
+      "tipo": "npc",
+      "evidencia": "receber presente de Lavala"
+    },
+    {
+      "ko": "워커홀릭 의상",
+      "en": "Clocked In Outfit",
+      "pt": "Traje Executivo",
+      "tipo": "item",
+      "evidencia": "usando o Traje Executivo era exibida"
+    },
+    {
+      "ko": "어둠의 틈",
+      "en": "Dark Rift",
+      "pt": "Rachadura da Escuridão",
+      "tipo": "sistema",
+      "evidencia": "monstro da Rachadura da Escuridão aparecia"
+    },
+    {
+      "ko": "개량형 둔갑서",
+      "en": "MOD Transformation Scroll",
+      "pt": "Pergaminho de Disfarce Aprimorado",
+      "tipo": "item",
+      "evidencia": "itens de Pergaminho de Disfarce Aprimorado em situações"
+    },
+    {
+      "ko": "기하",
+      "en": "Giha",
+      "pt": "Geeha",
+      "tipo": "chefe",
+      "evidencia": "o chefe Geeha do Abismo Imortal ficava"
+    },
+    {
+      "ko": "함신",
+      "en": "Khamsin",
+      "pt": "Tempestade de Areia",
+      "tipo": "chefe",
+      "evidencia": "o chefe Tempestade de Areia do Abismo Imortal usar"
+    },
+    {
+      "ko": "금강주",
+      "en": "Infinite Fortitude",
+      "pt": "Adamantina Concentrada",
+      "tipo": "skill",
+      "evidencia": "usar a mecânica da Adamantina Concentrada."
+    },
+    {
+      "ko": "가문 파견 보관함",
+      "en": "Family Dispatch Storage",
+      "pt": "Depósito de Expedição da Família",
+      "tipo": "sistema",
+      "evidencia": "Depósito de Expedição da Família → Transferir para Todos"
+    },
+    {
+      "ko": "가문 파견",
+      "en": "Family Dispatch",
+      "pt": "Expedição da Família",
+      "tipo": "sistema",
+      "evidencia": "após concluir uma Expedição da Família e enviá-la"
+    },
+    {
+      "ko": "에메시아 내성",
+      "en": "Hermesia Inner Castle",
+      "pt": "Castelo Interno de Hermesia",
+      "tipo": "local",
+      "evidencia": "Combate do Castelo Interno de Hermesia."
+    },
+    {
+      "ko": "에다나 방어구",
+      "en": "Edana's Defense Gear",
+      "pt": "Armadura de Edana",
+      "tipo": "item",
+      "evidencia": "retrato com a Armadura de Edana equipada"
+    },
+    {
+      "ko": "사건의 지평선",
+      "en": "Event Horizon",
+      "pt": "Horizonte de Eventos",
+      "tipo": "local",
+      "evidencia": "área de combate Horizonte de Eventos no servidor Arsha."
+    },
+    {
+      "ko": "전장의 증표",
+      "en": "Battlefield Tokens",
+      "pt": "Símbolo do Campo de Batalha",
+      "tipo": "item",
+      "evidencia": "trocável por Símbolo do Campo de Batalha, não exibia"
+    },
+    {
+      "ko": "금괴 상자",
+      "en": "Gold Bar Box",
+      "pt": "Baú de Barra de Ouro",
+      "tipo": "item",
+      "evidencia": "a explicação do Baú de Barra de Ouro, trocável por"
+    },
+    {
+      "ko": "스티커 UI",
+      "en": "Sticker UI",
+      "pt": "Etiqueta UI",
+      "tipo": "sistema",
+      "evidencia": "a Etiqueta UI funcionava no modo tela cheia"
+    },
+    {
+      "ko": "모험가 캠프",
+      "en": "Camping Grounds",
+      "pt": "Acampamento do Aventureiro",
+      "tipo": "sistema",
+      "evidencia": "perfil do Aventureiro no Acampamento do Aventureiro."
     }
   ]
 }
