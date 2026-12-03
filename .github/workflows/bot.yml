@@ -10,7 +10,7 @@ on:
         description: "O que fazer"
         type: choice
         default: rodar
-        options: [rodar, testar-fonte, publicar-fonte, testar-vozes, testar-webhooks, glossario-inicial]
+        options: [rodar, testar-fonte, publicar-fonte, testar-vozes, testar-webhooks, testar-modelos, glossario-inicial]
       fonte:
         description: "Fonte (testar-fonte: vai para #bot-logs; publicar-fonte: reposta o mais recente no canal de verdade)"
         type: choice
@@ -73,6 +73,7 @@ jobs:
             publicar-fonte) python -m bdo_bot testar-fonte ${FONTE//+/ } --publicar ;;
             testar-vozes) python -m bdo_bot testar-vozes ;;
             testar-webhooks) python -m bdo_bot testar-webhooks ;;
+            testar-modelos) python -m bdo_bot testar-modelos ;;
             glossario-inicial) python -m bdo_bot glossario-inicial 4 ;;
           esac
 

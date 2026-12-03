@@ -4,6 +4,7 @@
     python -m bdo_bot testar-fonte FONTE      reposta o post mais recente da FONTE no #bot-logs
     python -m bdo_bot testar-fonte FONTE --publicar   ...no canal de verdade
     python -m bdo_bot testar-vozes            manda um audio de cada voz no #bot-logs
+    python -m bdo_bot testar-modelos          lista os modelos do Gemini que a chave acessa (#bot-logs)
     python -m bdo_bot glossario-inicial N     compara os ultimos N patches SA/SEA/KR e abre um PR de termos
 """
 
@@ -233,6 +234,35 @@ def testar_webhooks() -> None:
     _discord().enviar("logs", [{"title": "🔌 Teste dos webhooks", "description": texto, "color": COR["lembrete"]}])
 
 
+def testar_modelos() -> None:
+    """Lista os modelos que a chave enxerga e testa um pedido curto em cada um que nao e Flash.
+    O relatorio vai para o #bot-logs; nao posta nada nos canais publicos."""
+    import httpx
+
+    from .ia import API
+
+    gemini = _gemini()
+    r = httpx.get(API, params={"pageSize": 1000}, headers={"x-goog-api-key": gemini.chave}, timeout=30)
+    r.raise_for_status()
+    nomes = sorted(m["name"].removeprefix("models/") for m in r.json().get("models", [])
+                   if "generateContent" in m.get("supportedGenerationMethods", []))
+    linhas = []
+    for nome in nomes:
+        if "flash" in nome or any(x in nome for x in ("tts", "image", "embedding", "gemma", "audio", "live")):
+            continue
+        try:
+            Gemini(gemini.chave, [nome], espera=0).json("Responda ok.", {"type": "object", "properties": {
+                "ok": {"type": "string"}}, "required": ["ok"]})
+            linhas.append(f"✅ `{nome}`")
+        except Exception as e:  # noqa: BLE001 - so um relatorio
+            linhas.append(f"❌ `{nome}`: {str(e)[:150]}")
+    texto = ("**Modelos não-Flash:**\n" + ("\n".join(linhas) or "nenhum") +
+             f"\n\n**Todos ({len(nomes)}):** " + ", ".join(f"`{n}`" for n in nomes))[:3990]
+    log.info("\n%s", texto)
+    _discord().enviar("logs", [{"title": "🧠 Teste dos modelos do Gemini", "description": texto,
+                                "color": COR["lembrete"]}])
+
+
 def mensagem() -> None:
     """Mensagem manual do dono. Le tudo de variaveis de ambiente (nada passa pelo shell)."""
     canal = os.environ.get("MSG_CANAL", "")
@@ -256,6 +286,7 @@ def main(argv: list[str] | None = None) -> None:
     sub.add_parser("testar-vozes")
     sub.add_parser("mensagem")
     sub.add_parser("testar-webhooks")
+    sub.add_parser("testar-modelos")
     g = sub.add_parser("glossario-inicial")
     g.add_argument("semanas", type=int, nargs="?", default=4)
     a = p.parse_args(argv)
@@ -267,6 +298,8 @@ def main(argv: list[str] | None = None) -> None:
         testar_vozes()
     elif a.comando == "testar-webhooks":
         testar_webhooks()
+    elif a.comando == "testar-modelos":
+        testar_modelos()
     elif a.comando == "mensagem":
         mensagem()
     else:
