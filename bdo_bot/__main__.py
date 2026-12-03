@@ -244,18 +244,24 @@ def testar_modelos() -> None:
     gemini = _gemini()
     r = httpx.get(API, params={"pageSize": 1000}, headers={"x-goog-api-key": gemini.chave}, timeout=30)
     r.raise_for_status()
-    nomes = sorted(m["name"].removeprefix("models/") for m in r.json().get("models", [])
-                   if "generateContent" in m.get("supportedGenerationMethods", []))
+    import re
+
+    info = {m["name"].removeprefix("models/"): m for m in r.json().get("models", [])
+            if "generateContent" in m.get("supportedGenerationMethods", [])}
+    nomes = sorted(info)
+    log.info("todos os modelos: %s", ", ".join(nomes))
     linhas = []
     for nome in nomes:
         if "flash" in nome or any(x in nome for x in ("tts", "image", "embedding", "gemma", "audio", "live")):
             continue
-        try:
-            Gemini(gemini.chave, [nome], espera=0).json("Responda ok.", {"type": "object", "properties": {
-                "ok": {"type": "string"}}, "required": ["ok"]})
-            linhas.append(f"✅ `{nome}`")
-        except Exception as e:  # noqa: BLE001 - so um relatorio
-            linhas.append(f"❌ `{nome}`: {str(e)[:150]}")
+        resp = httpx.post(f"{API}/{nome}:generateContent", headers={"x-goog-api-key": gemini.chave}, timeout=120,
+                          json={"contents": [{"role": "user", "parts": [{"text": "Responda ok."}]}]})
+        if resp.status_code == 200:
+            m = info[nome]
+            linhas.append(f"✅ `{nome}`: {m.get('displayName', '')} — {(m.get('description') or '')[:120]}")
+        else:
+            limite = re.search(r"limit: (\d+)", resp.text)
+            linhas.append(f"❌ `{nome}`: HTTP {resp.status_code}" + (f" (cota grátis: {limite.group(1)})" if limite else ""))
     texto = ("**Modelos não-Flash:**\n" + ("\n".join(linhas) or "nenhum") +
              f"\n\n**Todos ({len(nomes)}):** " + ", ".join(f"`{n}`" for n in nomes))[:3990]
     log.info("\n%s", texto)
