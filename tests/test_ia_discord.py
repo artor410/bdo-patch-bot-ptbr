@@ -100,7 +100,8 @@ def test_discord_sem_webhook_configurado_nao_quebra():
     d.enviar("patch", [{"title": "t"}])
 
 
-def test_patch_tenta_o_modelo_dos_patches_antes_e_cai_no_flash_se_ocupado():
+
+def test_modelo_insistente_e_tentado_4_vezes_antes_de_cair_no_proximo():
     chamados = []
 
     def tratar(req):
@@ -109,16 +110,13 @@ def test_patch_tenta_o_modelo_dos_patches_antes_e_cai_no_flash_se_ocupado():
             return httpx.Response(503)
         return httpx.Response(200, json=resposta_gemini({"ok": 1}))
 
-    ia = Gemini("K", modelos=["flash"], modelos_patch=["hydrogen"], espera=0,
+    ia = Gemini("K", modelos=["hydrogen", "flash"], insistir={"hydrogen"}, espera=0,
                 http=httpx.Client(transport=httpx.MockTransport(tratar)))
-    assert ia.json("patch", {}, patch=True) == {"ok": 1}
+    assert ia.json("x", {}) == {"ok": 1}
     assert chamados == ["hydrogen"] * 4 + ["flash"]
-    chamados.clear()
-    ia.json("evento", {})
-    assert chamados == ["flash"]
 
 
-def test_modelo_dos_patches_ganha_mais_tentativas_com_espera_crescente():
+def test_modelo_insistente_espera_cada_vez_mais_entre_tentativas(monkeypatch):
     chamados, esperas = [], []
 
     def tratar(req):
@@ -127,14 +125,13 @@ def test_modelo_dos_patches_ganha_mais_tentativas_com_espera_crescente():
             return httpx.Response(503)
         return httpx.Response(200, json=resposta_gemini({"de": "hydrogen"}))
 
-    ia = Gemini("K", modelos=["flash"], modelos_patch=["hydrogen"], espera=20,
+    monkeypatch.setattr("bdo_bot.ia.time.sleep", esperas.append)
+    ia = Gemini("K", modelos=["hydrogen", "flash"], insistir={"hydrogen"}, espera=20,
                 http=httpx.Client(transport=httpx.MockTransport(tratar)))
-    import bdo_bot.ia as modulo
-    original = modulo.time.sleep
-    modulo.time.sleep = esperas.append
-    try:
-        assert ia.json("patch", {}, patch=True) == {"de": "hydrogen"}
-    finally:
-        modulo.time.sleep = original
-    assert all("hydrogen" in c for c in chamados) and len(chamados) == 4
-    assert esperas == [20, 40, 60]
+    assert ia.json("x", {}) == {"de": "hydrogen"}
+    assert len(chamados) == 4 and esperas == [20, 40, 60]
+
+
+def test_modelo_padrao_e_o_hydrogen_com_o_flash_de_reserva():
+    ia = Gemini("K")
+    assert ia.modelos[0] == "gemini-4-hydrogen" and any("flash" in m for m in ia.modelos[1:])

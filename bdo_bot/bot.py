@@ -167,7 +167,7 @@ class Bot:
         elif tipo == Tipo.PATCH_SA:
             self._patch_sa(item, det, texto, termos)
         elif tipo == Tipo.HOTFIX_SA:
-            r = self.ia.json(prompts.hotfix(texto, termos), prompts.SCHEMA_HOTFIX, patch=True)
+            r = self.ia.json(prompts.hotfix(texto, termos), prompts.SCHEMA_HOTFIX)
             self.discord.enviar("patch", embeds_hotfix(r, det.titulo or item.titulo, item.url))
         elif tipo == Tipo.EVENTO_SA:
             self._evento(item, det, texto, termos)
@@ -193,10 +193,10 @@ class Bot:
             rodape = "Preview via SEA: o SA costuma receber o mesmo patch ~4h depois"
         imagens = self._imagens(det.corpo_html, evento=False)
         prompt = prompts.patch(texto, idioma, contexto, termos, self.itens(texto, lingua))
-        r = self.ia.json(prompt, prompts.SCHEMA_PATCH, imagens, patch=True)
+        r = self.ia.json(prompt, prompts.SCHEMA_PATCH, imagens)
         if _fora_do_portugues(r):
             # alguns modelos menores resumem sem traduzir: pede de novo, mais firme
-            r = self.ia.json(prompt + prompts.INSISTE_PORTUGUES, prompts.SCHEMA_PATCH, imagens, patch=True)
+            r = self.ia.json(prompt + prompts.INSISTE_PORTUGUES, prompts.SCHEMA_PATCH, imagens)
             if _fora_do_portugues(r):
                 # costuma acontecer quando so o modelo menor esta disponivel: tenta de novo mais tarde
                 raise IAIndisponivel("a IA respondeu em coreano duas vezes; não postei e vou tentar de novo "
@@ -230,12 +230,12 @@ class Bot:
         if preview is None:
             imagens = self._imagens(det.corpo_html, evento=False)
             r = self.ia.json(prompts.patch(texto, "português (texto oficial do SA)", "servidor SA", termos, []),
-                             prompts.SCHEMA_PATCH, imagens, patch=True)
+                             prompts.SCHEMA_PATCH, imagens)
             embeds = embeds_patch(r, f"🟢 {titulo}", item.url, item.imagem, "Atualização SA", COR["patch_sa"])
             self.discord.enviar("patch", embeds, self._falar(r.get("roteiro_audio", "")))
             return
         termos_sea = list({t: None for t in termos + self.glossario.relevantes(texto_sea)})
-        r = self.ia.json(prompts.comparar(texto, texto_sea, termos_sea), prompts.SCHEMA_COMPARA, patch=True)
+        r = self.ia.json(prompts.comparar(texto, texto_sea, termos_sea), prompts.SCHEMA_COMPARA)
         anexo = None if r.get("conteudo_igual") else self._falar(r.get("roteiro_audio", ""))
         self.discord.enviar("patch", embeds_comparacao(r, titulo, item.url, preview["url"]), anexo)
         preview["usado"] = True
@@ -265,7 +265,7 @@ class Bot:
             except Exception:  # noqa: BLE001 - coreano e opcional
                 texto_kr = ""
             conhecidos = self.glossario.relevantes(texto_sa)
-            r = self.ia.json(prompts.aprender_termos(texto_sa, texto_sea, texto_kr, conhecidos), prompts.SCHEMA_TERMOS, patch=True)
+            r = self.ia.json(prompts.aprender_termos(texto_sa, texto_sea, texto_kr, conhecidos), prompts.SCHEMA_TERMOS)
             ja = set(self.estado["termos_propostos"]) | {t.chave() for t in self.termos_novos}
             for t in self.glossario.novos(r.get("termos", [])):
                 if t.chave() not in ja:

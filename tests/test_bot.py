@@ -52,12 +52,10 @@ class IA:
         self.chamadas = []
         self.compara_igual = compara_igual
         self.fim_evento = fim_evento
-        self.patch = []  # (campos do schema, patch=?) de cada chamada
 
-    def json(self, prompt, schema, imagens=None, temperatura=0.3, patch=False):
+    def json(self, prompt, schema, imagens=None, temperatura=0.3):
         props = schema["properties"]
         self.chamadas.append((prompt, list(props), imagens or []))
-        self.patch.append((list(props), patch))
         if "conteudo_igual" in props:
             return {"conteudo_igual": self.compara_igual,
                     "diferencas": [] if self.compara_igual else ["Só no SA: evento X"],
@@ -333,8 +331,8 @@ class IACoreana(IA):
         super().__init__()
         self.teimosia = teimosia
 
-    def json(self, prompt, schema, imagens=None, temperatura=0.3, patch=False):
-        r = super().json(prompt, schema, imagens, temperatura, patch)
+    def json(self, prompt, schema, imagens=None, temperatura=0.3):
+        r = super().json(prompt, schema, imagens, temperatura)
         if "destaques" in schema["properties"] and len(self.chamadas) <= self.teimosia:
             r = {"titulo_curto": "불멸의 나락", "destaques": ["불멸의 나락 난이도가 확장되었습니다"],
                  "secoes": [{"nome": "몬스터", "itens": ["보상 상향"]}], "roteiro_audio": "불멸의 나락"}
@@ -416,14 +414,3 @@ def test_lembretes_do_mesmo_horario_saem_numa_mensagem_so():
     assert canal == "eventos" and "Acabam em breve" in embeds[0]["title"]
     assert "[Banquete](https://u/50)" in d and "[Arena](https://u/52)" in d and "Longe" not in d
     assert f"<t:{int(fim.timestamp())}:R>" in d
-
-
-def test_patches_usam_o_modelo_dos_patches_e_eventos_e_loja_nao():
-    ia = IA()
-    bot, _ = montar(_post_global_lab(), {"vistos": {"globallab": []}}, ia)
-    bot.rodar(["globallab"])
-    assert ia.patch and all(p for _, p in ia.patch)
-
-    ia = IA()
-    _evento_unico(AGORA - timedelta(days=1), ia).rodar(["sa_eventos"])
-    assert ia.patch and not any(p for _, p in ia.patch)

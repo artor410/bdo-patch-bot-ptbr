@@ -25,7 +25,7 @@ from .fontes import FONTES, URL_CLASSES, URL_LISTA_KR, Tipo, classificar, e_patc
 from .formatos import COR, embeds_manual
 from .github_pr import abrir_pr_glossario
 from .glossario import Glossario, Termo
-from .ia import MODELOS_PADRAO, MODELOS_PATCH_PADRAO, Gemini
+from .ia import MODELOS_PADRAO, Gemini
 from .integracoes import Audio, ItensArsha, Web, deve_avisar
 from .paginas import ler_classes, ler_detalhe, ler_lista
 from .texto import html_para_texto
@@ -58,11 +58,8 @@ def _gemini() -> Gemini:
     chave = os.environ.get("GEMINI_API_KEY", "")
     if not chave:
         sys.exit("GEMINI_API_KEY não configurada (rode scripts/configurar-segredos.ps1).")
-    def lista(env: str) -> list[str]:
-        return [m.strip() for m in os.environ.get(env, "").split(",") if m.strip()]
-
-    return Gemini(chave, lista("GEMINI_MODELOS") or MODELOS_PADRAO,
-                  modelos_patch=lista("GEMINI_MODELOS_PATCH") or MODELOS_PATCH_PADRAO)
+    modelos = [m.strip() for m in os.environ.get("GEMINI_MODELOS", "").split(",") if m.strip()]
+    return Gemini(chave, modelos or MODELOS_PADRAO)
 
 
 def _estado() -> dict:
@@ -206,7 +203,7 @@ def glossario_inicial(semanas: int) -> None:
             log.warning("sem SEA para %s", item.titulo)
             continue
         log.info("comparando %s", item.titulo)
-        r = gemini.json(prompts.aprender_termos(t_sa, t_sea, t_kr, glossario.relevantes(t_sa)), prompts.SCHEMA_TERMOS, patch=True)
+        r = gemini.json(prompts.aprender_termos(t_sa, t_sea, t_kr, glossario.relevantes(t_sa)), prompts.SCHEMA_TERMOS)
         for t in r.get("termos", []):
             t["evidencia"] = f"{item.titulo}: {t.get('evidencia', '')}"[:160]
         todos += r.get("termos", [])

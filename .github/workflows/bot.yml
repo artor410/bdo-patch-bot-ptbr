@@ -65,7 +65,6 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           TTS_VOZ: ${{ vars.TTS_VOZ }}
           GEMINI_MODELOS: ${{ inputs.modelos || vars.GEMINI_MODELOS }}
-          GEMINI_MODELOS_PATCH: ${{ vars.GEMINI_MODELOS_PATCH }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COMANDO: ${{ inputs.comando || 'rodar' }}
           FONTE: ${{ inputs.fonte }}
