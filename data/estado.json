@@ -69,6 +69,12 @@
    "lembrado": false,
    "titulo": "Renovação da Residência para o Ano-Novo",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8956&countryType=pt-BR"
+  },
+  "8971": {
+   "fim": "2027-01-01T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "Rastro Misterioso - Rastro de Gannicus",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8971&countryType=pt-BR"
   }
  },
  "previews": [
@@ -215,7 +221,8 @@
    "4600",
    "8953",
    "8954",
-   "8956"
+   "8956",
+   "8971"
   ],
   "sa_loja": [
    "8918",
