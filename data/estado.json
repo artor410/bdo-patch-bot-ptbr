@@ -6,13 +6,13 @@
  "eventos": {
   "8826": {
    "fim": "2026-12-10T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "[Passe Especial de Combate] Mais Recompensas!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8826&countryType=pt-BR"
   },
   "8855": {
    "fim": "2026-12-10T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "Passe Especial da Solare",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8855&countryType=pt-BR"
   },
@@ -24,19 +24,19 @@
   },
   "8932": {
    "fim": "2026-12-10T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "[Mês de Shakatu] A Loja de Derus está de volta!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8932&countryType=pt-BR"
   },
   "8933": {
    "fim": "2026-12-10T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "[Mês de Shakatu] Desafio do Presente de Derus",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8933&countryType=pt-BR"
   },
   "8934": {
    "fim": "2026-12-10T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "Registro Semanal da Guerra de Base",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8934&countryType=pt-BR"
   },
@@ -54,7 +54,7 @@
   },
   "8954": {
    "fim": "2026-12-10T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "[Arena Solare] Final da Temporada!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8954&countryType=pt-BR"
   },
