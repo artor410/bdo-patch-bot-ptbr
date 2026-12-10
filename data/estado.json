@@ -33,6 +33,30 @@
    "lembrado": false,
    "titulo": "Rastro Misterioso - Rastro de Gannicus",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8971&countryType=pt-BR"
+  },
+  "8997": {
+   "fim": "2027-01-14T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Passe Especial Diário: Visuais especiais estão de volta!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8997&countryType=pt-BR"
+  },
+  "8998": {
+   "fim": "2026-12-24T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Semana do Campo de Batalha Vermelho: Tudo o que precisamos é você",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8998&countryType=pt-BR"
+  },
+  "9000": {
+   "fim": "2026-12-16T12:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Assista ao vivo ao Banquete de Calpheon! Drops especiais da Twitch",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9000&countryType=pt-BR"
+  },
+  "9002": {
+   "fim": "2026-12-12T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Reúnam-se para o Banquete de Calpheon 2026!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9002&countryType=pt-BR"
   }
  },
  "previews": [
@@ -45,7 +69,8 @@
   {
    "id": "34892",
    "publicado": "2026-12-10T02:00:00+00:00",
-   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=34892"
+   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=34892",
+   "usado": true
   }
  ],
  "tentativas": {},
@@ -89,9 +114,41 @@
   "전장의 증표",
   "금괴 상자",
   "스티커 ui",
-  "모험가 캠프"
+  "모험가 캠프",
+  "아타니스의 빛나는 그릇",
+  "풍미의 결정",
+  "축복의 흔적",
+  "풍요를 담은 사료 단지",
+  "오비벨렌의 사료 그릇",
+  "영원을 담은 숨결",
+  "걸작 : 아타니스의 빛나는 그릇",
+  "예민한 산호 돌멘게",
+  "에다니아 외부",
+  "루살카 산호",
+  "산호 돌멘게 전신 박제",
+  "산호 조각",
+  "종말의 숨결",
+  "야생의 별",
+  "경회루",
+  "스칼라",
+  "흐름 : 황금 궤적",
+  "걷잡을 수 없는 힘",
+  "두 발 차기",
+  "역중력 도약",
+  "흐름 : 황금 천둥",
+  "흑정령 : 역중력 도약",
+  "흐름 : 황금 파도",
+  "흐름 : 황금 폭격",
+  "태양의 기사 의상",
+  "영예로운 솔라레의 상자",
+  "복주머니",
+  "작업 지식",
+  "숙달 포장 기술",
+  "솔라레의 증표",
+  "번갯불 흔적",
+  "산호 돌멘게"
  ],
- "ultimo_patch_sa": "2026-12-03T06:00:00+00:00",
+ "ultimo_patch_sa": "2026-12-10T06:00:00+00:00",
  "vistos": {
   "globallab": [
    "20086",
@@ -150,7 +207,8 @@
    "8511",
    "8937",
    "8950",
-   "8970"
+   "8970",
+   "8996"
   ],
   "sa_eventos": [
    "5644",
@@ -187,7 +245,12 @@
    "8953",
    "8954",
    "8956",
-   "8971"
+   "8971",
+   "3583",
+   "8997",
+   "8998",
+   "9000",
+   "9002"
   ],
   "sa_loja": [
    "8918",
@@ -214,7 +277,8 @@
    "8367",
    "8319",
    "8289",
-   "8952"
+   "8952",
+   "9001"
   ],
   "sea": [
    "34780",
