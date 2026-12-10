@@ -499,6 +499,230 @@
       "pt": "Laurau",
       "tipo": "chefe",
       "evidencia": "Notas da Atualização – 05 de novembro de 2026 (qui.): [Semanal] Subjugação de Laurau"
+    },
+    {
+      "ko": "아타니스의 빛나는 그릇",
+      "en": "Atanis's Shining Bowl",
+      "pt": "Tigela Brilhante de Atanis",
+      "tipo": "item",
+      "evidencia": "novo tesouro de Black Desert: a “Tigela Brilhante de Atanis”."
+    },
+    {
+      "ko": "풍미의 결정",
+      "en": "Crystal of Flavor",
+      "pt": "Gema do Sabor",
+      "tipo": "item",
+      "evidencia": "Adição de \" Gema do Sabor\" e \" Vestígio da Bênção\""
+    },
+    {
+      "ko": "축복의 흔적",
+      "en": "Trace of Blessing",
+      "pt": "Vestígio da Bênção",
+      "tipo": "item",
+      "evidencia": "Adição de \" Gema do Sabor\" e \" Vestígio da Bênção\""
+    },
+    {
+      "ko": "풍요를 담은 사료 단지",
+      "en": "Jar of Plenty",
+      "pt": "Pote de Ração da Abundância",
+      "tipo": "item",
+      "evidencia": "receita do novo item \" Pote de Ração da Abundância\" foi adicionada."
+    },
+    {
+      "ko": "오비벨렌의 사료 그릇",
+      "en": "Obi Bellen's Feed Bowl",
+      "pt": "Tigela de Ração de Ovi Bellen",
+      "tipo": "item",
+      "evidencia": "Tigela de Ração de Ovi Bellen Sopro da Eternidade"
+    },
+    {
+      "ko": "영원을 담은 숨결",
+      "en": "Breath of Eternity",
+      "pt": "Sopro da Eternidade",
+      "tipo": "item",
+      "evidencia": "Tigela Ração de Ovi Bellen e Sopro da Eternidade"
+    },
+    {
+      "ko": "걸작 : 아타니스의 빛나는 그릇",
+      "en": "Masterpiece: Atanis's Shining Bowl",
+      "pt": "Obra-Prima: Tigela Brilhante de Atanis",
+      "tipo": "item",
+      "evidencia": "obter a Obra-Prima: Tigela Brilhante de Atanis."
+    },
+    {
+      "ko": "예민한 산호 돌멘게",
+      "en": "Sensitive Coral Stoneback Crab",
+      "pt": "Caranguejo-Pedra de Coral Astuto",
+      "tipo": "monstro",
+      "evidencia": "Adicionamos o Caranguejo-Pedra de Coral Astuto, um novo monstro de Caça"
+    },
+    {
+      "ko": "에다니아 외부",
+      "en": "Outer Edania",
+      "pt": "Exterior de Edania",
+      "tipo": "local",
+      "evidencia": "novo monstro de Caça de Tiro, no Exterior de Edania."
+    },
+    {
+      "ko": "루살카 산호",
+      "en": "Rusalka's Coral",
+      "pt": "Coral de Rusalka",
+      "tipo": "item",
+      "evidencia": "obter o Coral de Rusalka com a Caça de Tiro"
+    },
+    {
+      "ko": "산호 돌멘게 전신 박제",
+      "en": "Stuffed Coral Stoneback Crab",
+      "pt": "Caranguejo-Pedra de Coral Empalhado",
+      "tipo": "item",
+      "evidencia": "Coral de Rusalka | Caranguejo-Pedra de Coral Empalhado"
+    },
+    {
+      "ko": "산호 조각",
+      "en": "Coral Piece",
+      "pt": "Fragmento de Coral",
+      "tipo": "item",
+      "evidencia": "Caranguejo-Pedra de Coral Empalhado | Fragmento de Coral"
+    },
+    {
+      "ko": "종말의 숨결",
+      "en": "Breath of the Endtimes",
+      "pt": "Suspiro do Apocalipse",
+      "tipo": "item",
+      "evidencia": "Suspiro do Apocalipse | Gema Negra"
+    },
+    {
+      "ko": "야생의 별",
+      "en": "Wildspark",
+      "pt": "Estrela Silvestre",
+      "tipo": "item",
+      "evidencia": "Chifre de Fogo | Estrela Silvestre"
+    },
+    {
+      "ko": "경회루",
+      "en": "Gyeonghoeru Pavilion",
+      "pt": "Pavilhão Gyeonghoeru",
+      "tipo": "local",
+      "evidencia": "cenário de palco no Pavilhão Gyeonghoeru de Seul"
+    },
+    {
+      "ko": "스칼라",
+      "en": "Scholar",
+      "pt": "Erudita",
+      "tipo": "classe",
+      "evidencia": "A Erudita é uma classe que, durante a caça"
+    },
+    {
+      "ko": "흐름 : 황금 궤적",
+      "en": "Flow: Golden Trajectory",
+      "pt": "Fluxo: Caminho Dourado",
+      "tipo": "skill",
+      "evidencia": "Fluxo: Caminho Dourado | Dano de Golpe 9970%"
+    },
+    {
+      "ko": "걷잡을 수 없는 힘",
+      "en": "Infinite Power",
+      "pt": "Ma-rre-ta-da-ha!",
+      "tipo": "skill",
+      "evidencia": "Ma-rre-ta-da-ha! | Dano de Golpe antes de concluir"
+    },
+    {
+      "ko": "두 발 차기",
+      "en": "Drop Kick",
+      "pt": "Chute Duplo",
+      "tipo": "skill",
+      "evidencia": "Chute Duplo | Dano de Golpe 5916%"
+    },
+    {
+      "ko": "역중력 도약",
+      "en": "One Giant Leap",
+      "pt": "Uma Bela Marretada",
+      "tipo": "skill",
+      "evidencia": "Uma Bela Marretada | Dano de Golpe 8102%"
+    },
+    {
+      "ko": "흐름 : 황금 천둥",
+      "en": "Flow: Golden Thunder",
+      "pt": "Fluxo: Trovão Dourado",
+      "tipo": "skill",
+      "evidencia": "habilidades Fluxo: Trovão Dourado e Espírito Negro"
+    },
+    {
+      "ko": "흑정령 : 역중력 도약",
+      "en": "Black Spirit: One Giant Leap",
+      "pt": "Espírito Negro: Uma Bela Marretada",
+      "tipo": "skill",
+      "evidencia": "Espírito Negro: Uma Bela Marretada também aumenta."
+    },
+    {
+      "ko": "흐름 : 황금 파도",
+      "en": "Flow: Golden Wave",
+      "pt": "Fluxo: Onda Dourada",
+      "tipo": "skill",
+      "evidencia": "Fluxo: Onda Dourada | Dano de Golpe 1"
+    },
+    {
+      "ko": "흐름 : 황금 폭격",
+      "en": "Flow: Golden Skyfall",
+      "pt": "Fluxo: Queda Dourada",
+      "tipo": "skill",
+      "evidencia": "Fluxo: Queda Dourada | Dano de Golpe 1"
+    },
+    {
+      "ko": "태양의 기사 의상",
+      "en": "Solare Knight Outfit",
+      "pt": "Traje Cavaleiro do Sol",
+      "tipo": "item",
+      "evidencia": "O Traje Cavaleiro do Sol e o Baú de Solare Honroso"
+    },
+    {
+      "ko": "영예로운 솔라레의 상자",
+      "en": "Glorious Solare Box",
+      "pt": "Baú de Solare Honroso",
+      "tipo": "item",
+      "evidencia": "Baú de Solare Honroso"
+    },
+    {
+      "ko": "복주머니",
+      "en": "Lucky Pouch",
+      "pt": "Bolsa da Sorte",
+      "tipo": "skill",
+      "evidencia": "Adição de 'Bolsa da Sorte', nova habilidade de trabalhador."
+    },
+    {
+      "ko": "작업 지식",
+      "en": "Trade Know-How",
+      "pt": "Conhecimento de Trabalho",
+      "tipo": "skill",
+      "evidencia": "Nome da habilidade: Conhecimento de Trabalho"
+    },
+    {
+      "ko": "숙달 포장 기술",
+      "en": "Proficient Packing",
+      "pt": "Embalagem Proficiente",
+      "tipo": "skill",
+      "evidencia": "Nome da habilidade Embalagem Proficiente"
+    },
+    {
+      "ko": "솔라레의 증표",
+      "en": "Seal of Solare",
+      "pt": "Símbolo de Solare",
+      "tipo": "item",
+      "evidencia": "Símbolo de Solare | x500"
+    },
+    {
+      "ko": "번갯불 흔적",
+      "en": "Trace of Thunderbolt",
+      "pt": "Vestígio do Relâmpago",
+      "tipo": "item",
+      "evidencia": "Vestígio do Relâmpago | x30"
+    },
+    {
+      "ko": "산호 돌멘게",
+      "en": "Coral Stoneback Crab",
+      "pt": "Caranguejo-Pedra de Coral",
+      "tipo": "monstro",
+      "evidencia": "pontos de aparição do Caranguejo-Pedra de Coral"
     }
   ]
 }
