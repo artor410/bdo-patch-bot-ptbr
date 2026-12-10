@@ -77,6 +77,11 @@
    "publicado": "2026-12-03T03:00:00+00:00",
    "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=34820",
    "usado": true
+  },
+  {
+   "id": "34892",
+   "publicado": "2026-12-10T02:00:00+00:00",
+   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=34892"
   }
  ],
  "tentativas": {},
@@ -274,7 +279,8 @@
    "19820",
    "34786",
    "34820",
-   "34850"
+   "34850",
+   "34892"
   ]
  }
 }
