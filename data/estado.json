@@ -54,7 +54,7 @@
   },
   "9002": {
    "fim": "2026-12-12T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "Reúnam-se para o Banquete de Calpheon 2026!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9002&countryType=pt-BR"
   }
