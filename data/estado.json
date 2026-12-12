@@ -51,6 +51,12 @@
    "lembrado": false,
    "titulo": "Assista ao vivo ao Banquete de Calpheon! Drops especiais da Twitch",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9000&countryType=pt-BR"
+  },
+  "9031": {
+   "fim": "2027-02-25T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "Gratidão em Dobro & Recompensas de Login",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9031&countryType=pt-BR"
   }
  },
  "previews": [
@@ -247,7 +253,8 @@
    "9000",
    "9002",
    "1152",
-   "9030"
+   "9030",
+   "9031"
   ],
   "sa_loja": [
    "8918",
