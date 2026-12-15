@@ -48,7 +48,7 @@
   },
   "9000": {
    "fim": "2026-12-16T12:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "Assista ao vivo ao Banquete de Calpheon! Drops especiais da Twitch",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9000&countryType=pt-BR"
   },
