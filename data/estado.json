@@ -6,7 +6,7 @@
  "eventos": {
   "8888": {
    "fim": "2026-12-17T02:59:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "Presentes de Boas-vindas!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8888&countryType=pt-BR"
   },
