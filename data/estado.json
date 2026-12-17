@@ -1,9 +1,11 @@
 {
  "erros_avisados": {
+  "Espírito Natalino em Velia! (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9051&countryType=pt-BR): IAIndisponivel: gemini-4-hydrogen: HT": "2026-12-17T13:00:34.950441+00:00",
   "[Novos/Retornando] Recompensas de Boas-Vindas (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9046&countryType=pt-BR): IAIndisponivel: gem": "2026-12-17T12:33:40.889469+00:00",
   "[Novos/Retornando] Sua Chance Chegou! Entre para uma Guilda e Ganhe Presentes (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9049&country": "2026-12-17T12:33:40.889469+00:00",
   "[Presente do Banquete de Calpheon] Crepúsculo do Fim (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9048&countryType=pt-BR): IAIndisponiv": "2026-12-17T12:33:40.889469+00:00",
-  "[Promoção de Inverno] Ofertas de Pacotes e Kits (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9023&countryType=pt-BR): IAIndisponivel: g": "2026-12-17T12:33:40.889469+00:00"
+  "[Promoção de Inverno] Ofertas de Pacotes e Kits (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9023&countryType=pt-BR): IAIndisponivel: g": "2026-12-17T12:33:40.889469+00:00",
+  "evento sem data de fim reconhecida (sem contagem e sem lembrete): [Presente do Banquete de Calpheon] Crepúsculo do Fim -> '2027-07-23T23:59'": "2026-12-17T13:00:34.950441+00:00"
  },
  "eventos": {
   "8935": {
@@ -41,6 +43,12 @@
    "lembrado": false,
    "titulo": "Gratidão em Dobro & Recompensas de Login",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9031&countryType=pt-BR"
+  },
+  "9046": {
+   "fim": "2027-07-02T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "[Novos/Retornando] Recompensas de Boas-Vindas",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9046&countryType=pt-BR"
   },
   "9047": {
    "fim": "2026-12-31T06:00:00+00:00",
@@ -253,7 +261,9 @@
    "9030",
    "9031",
    "1188",
-   "9047"
+   "9047",
+   "9046",
+   "9048"
   ],
   "sa_loja": [
    "8918",
