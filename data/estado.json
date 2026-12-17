@@ -70,6 +70,24 @@
    "lembrado": false,
    "titulo": "[Novos/Retornando] Entre para uma Guilda, Ganhe um Presente",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9049&countryType=pt-BR"
+  },
+  "9051": {
+   "fim": "2026-12-31T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Espírito Natalino em Velia!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9051&countryType=pt-BR"
+  },
+  "9052": {
+   "fim": "2027-01-14T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Mobília Especial",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9052&countryType=pt-BR"
+  },
+  "9059": {
+   "fim": "2027-01-14T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "[Despertar de Agent] Provação do Ceifador",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9059&countryType=pt-BR"
   }
  },
  "previews": [
@@ -280,7 +298,10 @@
    "9046",
    "9048",
    "9023",
-   "9049"
+   "9049",
+   "9051",
+   "9052",
+   "9059"
   ],
   "sa_loja": [
    "8918",
