@@ -83,6 +83,12 @@
    "titulo": "Mobília Especial",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9052&countryType=pt-BR"
   },
+  "9053": {
+   "fim": "2027-01-01T12:00:00+00:00",
+   "lembrado": false,
+   "titulo": "[Despertar de Agent] Twitch Drops Diários",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9053&countryType=pt-BR"
+  },
   "9059": {
    "fim": "2027-01-14T02:59:00+00:00",
    "lembrado": false,
@@ -301,7 +307,8 @@
    "9049",
    "9051",
    "9052",
-   "9059"
+   "9059",
+   "9053"
   ],
   "sa_loja": [
    "8918",
