@@ -1,7 +1,9 @@
 {
  "erros_avisados": {
-  "evento sem data de fim reconhecida (sem contagem e sem lembrete): Aprimore a Arma Principal Soberana! (Última atualização: 27/11/2025 06:00 UTC-3) -> '2025-11-2": "2026-11-26T18:10:27.276688+00:00",
-  "evento sem data de fim reconhecida (sem contagem e sem lembrete): O roubo de Selos dos 10 anos da Deadeye! -> '2025-01-31T23:59'": "2026-11-26T18:10:27.276688+00:00"
+  "[Novos/Retornando] Recompensas de Boas-Vindas (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9046&countryType=pt-BR): IAIndisponivel: gem": "2026-12-17T12:33:40.889469+00:00",
+  "[Novos/Retornando] Sua Chance Chegou! Entre para uma Guilda e Ganhe Presentes (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9049&country": "2026-12-17T12:33:40.889469+00:00",
+  "[Presente do Banquete de Calpheon] Crepúsculo do Fim (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9048&countryType=pt-BR): IAIndisponiv": "2026-12-17T12:33:40.889469+00:00",
+  "[Promoção de Inverno] Ofertas de Pacotes e Kits (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9023&countryType=pt-BR): IAIndisponivel: g": "2026-12-17T12:33:40.889469+00:00"
  },
  "eventos": {
   "8935": {
@@ -39,6 +41,12 @@
    "lembrado": false,
    "titulo": "Gratidão em Dobro & Recompensas de Login",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9031&countryType=pt-BR"
+  },
+  "9047": {
+   "fim": "2026-12-31T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "TURBINE! Hot Time do Banquete de Calpheon",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9047&countryType=pt-BR"
   }
  },
  "previews": [
@@ -135,7 +143,7 @@
   "번갯불 흔적",
   "산호 돌멘게"
  ],
- "ultimo_patch_sa": "2026-12-10T06:00:00+00:00",
+ "ultimo_patch_sa": "2026-12-16T18:21:00+00:00",
  "vistos": {
   "globallab": [
    "20086",
@@ -197,7 +205,8 @@
    "8950",
    "8970",
    "8996",
-   "9019"
+   "9019",
+   "9043"
   ],
   "sa_eventos": [
    "5644",
@@ -243,7 +252,8 @@
    "1152",
    "9030",
    "9031",
-   "1188"
+   "1188",
+   "9047"
   ],
   "sa_loja": [
    "8918",
@@ -272,7 +282,8 @@
    "8289",
    "8952",
    "9001",
-   "9028"
+   "9028",
+   "9050"
   ],
   "sea": [
    "34780",
