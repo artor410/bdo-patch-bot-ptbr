@@ -104,6 +104,18 @@
    "lembrado": false,
    "titulo": "Recompensas Triplas de Vell e Garmoth",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9104&countryType=pt-BR"
+  },
+  "9105": {
+   "fim": "2027-02-18T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "Presentes da Aula de Combate: Edição Kharazad",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9105&countryType=pt-BR"
+  },
+  "9106": {
+   "fim": "2027-01-21T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Arena Solare: O Retorno da Confusão em Grupo!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9106&countryType=pt-BR"
   }
  },
  "previews": [
@@ -132,7 +144,8 @@
   {
    "id": "35012",
    "publicado": "2026-12-24T02:00:00+00:00",
-   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=35012"
+   "url": "https://blackdesert.pearlabyss.com/Asia/en-US/News/Notice/Detail?_boardNo=35012",
+   "usado": true
   }
  ],
  "tentativas": {},
@@ -208,7 +221,43 @@
   "숙달 포장 기술",
   "솔라레의 증표",
   "번갯불 흔적",
-  "산호 돌멘게"
+  "산호 돌멘게",
+  "발키리",
+  "아처",
+  "에이전트",
+  "드라카니아",
+  "란",
+  "아그리스의 열기",
+  "길드 전쟁",
+  "길드 명성",
+  "흑정령",
+  "마가한의 서",
+  "하이퍼부스트",
+  "올비아 아카데미",
+  "칼페온 연회",
+  "비취별빛 숲",
+  "가이핀라시아 지하",
+  "홍림채",
+  "끝없는 겨울의 산",
+  "발렌시아",
+  "오딜리타",
+  "아침의 나라",
+  "카마실비아",
+  "메디아",
+  "아레시온 신전",
+  "그라나",
+  "에메시아",
+  "가모스",
+  "샤카투",
+  "엠마 바탈리",
+  "바란",
+  "역류한 가모스의 심장",
+  "크론석",
+  "발크스의 외침",
+  "흑정령 : 엔슬라의 신성",
+  "루트라곤의 부름",
+  "유성우",
+  "환상 오르피스"
  ],
  "ultimo_patch_sa": "2026-12-24T06:00:00+00:00",
  "vistos": {
@@ -277,7 +326,8 @@
    "9019",
    "9043",
    "9075",
-   "9077"
+   "9077",
+   "9088"
   ],
   "sa_eventos": [
    "5644",
@@ -337,7 +387,9 @@
    "9101",
    "9102",
    "9103",
-   "9104"
+   "9104",
+   "9105",
+   "9106"
   ],
   "sa_loja": [
    "8918",
