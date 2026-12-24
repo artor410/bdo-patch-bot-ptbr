@@ -499,6 +499,258 @@
       "pt": "Laurau",
       "tipo": "chefe",
       "evidencia": "Notas da Atualização – 05 de novembro de 2026 (qui.): [Semanal] Subjugação de Laurau"
+    },
+    {
+      "ko": "발키리",
+      "en": "Valkyrie",
+      "pt": "Valquíria",
+      "tipo": "classe",
+      "evidencia": "[Valquíria] Correção do erro no qual o efeito de Ataque Baixo"
+    },
+    {
+      "ko": "아처",
+      "en": "Archer",
+      "pt": "Arqueiro",
+      "tipo": "classe",
+      "evidencia": "[Arqueiro] Correção do erro no qual, ao cancelar o uso da habilidade"
+    },
+    {
+      "ko": "에이전트",
+      "en": "Agent",
+      "pt": "Agent",
+      "tipo": "classe",
+      "evidencia": "[Agent] Remoção de \"Ao acertar o último golpe, recuperação de HP"
+    },
+    {
+      "ko": "드라카니아",
+      "en": "Drakania",
+      "pt": "Drakania",
+      "tipo": "classe",
+      "evidencia": "[Drakania] Correção do erro no qual a aparência da Estilha Dracônica Soberana"
+    },
+    {
+      "ko": "란",
+      "en": "Lahn",
+      "pt": "Lahn",
+      "tipo": "classe",
+      "evidencia": "[Lahn] Correção do erro no qual não era possível aceitar a missão"
+    },
+    {
+      "ko": "아그리스의 열기",
+      "en": "Agris Fever",
+      "pt": "Febre de Agris",
+      "tipo": "sistema",
+      "evidencia": "A Febre de Agris é um recurso que permite consumir pontos"
+    },
+    {
+      "ko": "길드 전쟁",
+      "en": "Guild War",
+      "pt": "Guerra de Guilda",
+      "tipo": "sistema",
+      "evidencia": "Ajustes na declaração de Guerra de Guilda"
+    },
+    {
+      "ko": "길드 명성",
+      "en": "Guild Fame",
+      "pt": "Fama da Guilda",
+      "tipo": "sistema",
+      "evidencia": "com a atualização da Fama da Guilda, também introduzimos"
+    },
+    {
+      "ko": "흑정령",
+      "en": "Black Spirit",
+      "pt": "Espírito Negro",
+      "tipo": "sistema",
+      "evidencia": "mecânica de combate do Espírito Negro."
+    },
+    {
+      "ko": "마가한의 서",
+      "en": "Book of Margahan",
+      "pt": "Livro de Magahan",
+      "tipo": "sistema",
+      "evidencia": "Após concluir o Diário de Aventura do Livro de Magahan"
+    },
+    {
+      "ko": "하이퍼부스트",
+      "en": "HYPERBOOST",
+      "pt": "HYPERBOOST",
+      "tipo": "sistema",
+      "evidencia": "aceitar a missão \"[HYPERBOOST] Crescimento Concluído!\"."
+    },
+    {
+      "ko": "올비아 아카데미",
+      "en": "Olvia Academy",
+      "pt": "Academia de Olvia",
+      "tipo": "local",
+      "evidencia": "Cumprir os requisitos de graduação da Academia de Olvia ou graduar-se."
+    },
+    {
+      "ko": "칼페온 연회",
+      "en": "Calpheon Ball",
+      "pt": "Banquete de Calpheon",
+      "tipo": "outro",
+      "evidencia": "no último Banquete de Calpheon, anunciamos uma mudança"
+    },
+    {
+      "ko": "비취별빛 숲",
+      "en": "Jade Starlight Forest",
+      "pt": "Floresta Jade Estelar",
+      "tipo": "local",
+      "evidencia": "Floresta Jade Estelar: Nv. 61 → Nv. 68"
+    },
+    {
+      "ko": "가이핀라시아 지하",
+      "en": "Gyfin Rhasia Temple (Underground)",
+      "pt": "Subterrâneo do Templo de Gyfin Rhasia",
+      "tipo": "local",
+      "evidencia": "Subterrâneo do Templo de Gyfin Rhasia: Nv. 62 → Nv. 66"
+    },
+    {
+      "ko": "홍림채",
+      "en": "Honglim Base",
+      "pt": "Base Hong-Nim",
+      "tipo": "local",
+      "evidencia": "Base Hong-Nim: Nv. 61 → Nv. 62"
+    },
+    {
+      "ko": "끝없는 겨울의 산",
+      "en": "Mountain of Eternal Winter",
+      "pt": "Montanha do Inverno Sem Fim",
+      "tipo": "local",
+      "evidencia": "regiões da Montanha do Inverno Sem Fim, Valência e O'dyllita."
+    },
+    {
+      "ko": "발렌시아",
+      "en": "Valencia",
+      "pt": "Valência",
+      "tipo": "local",
+      "evidencia": "regiões da Montanha do Inverno Sem Fim, Valência e O'dyllita."
+    },
+    {
+      "ko": "오딜리타",
+      "en": "O'dyllita",
+      "pt": "O'dyllita",
+      "tipo": "local",
+      "evidencia": "regiões da Montanha do Inverno Sem Fim, Valência e O'dyllita."
+    },
+    {
+      "ko": "아침의 나라",
+      "en": "Land of the Morning Light",
+      "pt": "Terra do Amanhecer",
+      "tipo": "local",
+      "evidencia": "ao escolher a Terra do Amanhecer como região inicial."
+    },
+    {
+      "ko": "카마실비아",
+      "en": "Kamasylvia",
+      "pt": "Kamasylvia",
+      "tipo": "local",
+      "evidencia": "na missão \"[Aula de Caça] Caça de Animais em Kamasylvia\""
+    },
+    {
+      "ko": "메디아",
+      "en": "Mediah",
+      "pt": "Mediah",
+      "tipo": "local",
+      "evidencia": "em Ecologia de Mediah - Criaturas de Mediah."
+    },
+    {
+      "ko": "아레시온 신전",
+      "en": "Aresion Temple",
+      "pt": "Santuário de Aresion",
+      "tipo": "local",
+      "evidencia": "não eram exibidos em determinados locais do Santuário de Aresion."
+    },
+    {
+      "ko": "그라나",
+      "en": "Grána",
+      "pt": "Graná",
+      "tipo": "local",
+      "evidencia": "próximo à entrada norte do 1º Piso de Graná Nº 8"
+    },
+    {
+      "ko": "에메시아",
+      "en": "Hermesia",
+      "pt": "Hermesia",
+      "tipo": "local",
+      "evidencia": "[Hermesia] Correção do erro no qual a aparência do NPC Baran"
+    },
+    {
+      "ko": "가모스",
+      "en": "Garmoth",
+      "pt": "Garmoth",
+      "tipo": "chefe",
+      "evidencia": "\"[Arma Soberana] Obter o Coração Reverso do Garmoth\"."
+    },
+    {
+      "ko": "샤카투",
+      "en": "Shakatu",
+      "pt": "Shakatu",
+      "tipo": "npc",
+      "evidencia": "ao abrir a interface de conhecimento próximo ao NPC Shakatu."
+    },
+    {
+      "ko": "엠마 바탈리",
+      "en": "Emma Bartali",
+      "pt": "Emma Bartali",
+      "tipo": "npc",
+      "evidencia": "Concluir todo o Diário de Emma Bartali do Diário de Aventura"
+    },
+    {
+      "ko": "바란",
+      "en": "Baran",
+      "pt": "Baran",
+      "tipo": "npc",
+      "evidencia": "[Hermesia] Correção do erro no qual a aparência do NPC Baran"
+    },
+    {
+      "ko": "역류한 가모스의 심장",
+      "en": "Inverted Heart of Garmoth",
+      "pt": "Coração Reverso do Garmoth",
+      "tipo": "item",
+      "evidencia": "\"[Arma Soberana] Obter o Coração Reverso do Garmoth\"."
+    },
+    {
+      "ko": "크론석",
+      "en": "Cron Stones",
+      "pt": "Pedras Cron",
+      "tipo": "item",
+      "evidencia": "as quantidades de Pedras Cron e Gritos de Valks que podiam ser extraídos"
+    },
+    {
+      "ko": "발크스의 외침",
+      "en": "Valks' Cry",
+      "pt": "Gritos de Valks",
+      "tipo": "item",
+      "evidencia": "as quantidades de Pedras Cron e Gritos de Valks que podiam ser extraídos"
+    },
+    {
+      "ko": "흑정령 : 엔슬라의 신성",
+      "en": "Black Spirit: Sanctitas de Enslar",
+      "pt": "Espírito Negro: Salto de Enslar",
+      "tipo": "skill",
+      "evidencia": "não era exibido na descrição da habilidade Espírito Negro: Salto de Enslar."
+    },
+    {
+      "ko": "루트라곤의 부름",
+      "en": "Luthraghon's Call",
+      "pt": "Chamado de Lutra'ghon",
+      "tipo": "skill",
+      "evidencia": "ao cancelar o uso da habilidade Chamado de Lutra'ghon durante"
+    },
+    {
+      "ko": "유성우",
+      "en": "Meteor Dive",
+      "pt": "Chuva da Destruição",
+      "tipo": "skill",
+      "evidencia": "combinando-a com Chuva da Destruição, era possível ativar"
+    },
+    {
+      "ko": "환상 오르피스",
+      "en": "Dream Orphys",
+      "pt": "Orphys Lendário",
+      "tipo": "outro",
+      "evidencia": "da habilidade \"Voo Celeste\" do Orphys Lendário foi aumentada"
     }
   ]
 }
