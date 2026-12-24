@@ -1,14 +1,6 @@
 {
  "erros_avisados": {
-  "Espírito Natalino em Velia! (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9051&countryType=pt-BR): IAIndisponivel: gemini-4-hydrogen: HT": "2026-12-17T13:00:34.950441+00:00",
-  "[Despertar de Agent] Provação do Ceifador (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9059&countryType=pt-BR): IAIndisponivel: gemini-": "2026-12-17T15:30:59.477766+00:00",
-  "[Despertar de Agent] Twitch Drops Diários (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9053&countryType=pt-BR): IAIndisponivel: gemini-": "2026-12-17T13:30:44.959463+00:00",
-  "[Despertar do Agent] Chance de Obter a Mobília Foice Espectral (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9052&countryType=pt-BR): IA": "2026-12-17T13:30:44.959463+00:00",
-  "[Novos/Retornando] Recompensas de Boas-Vindas (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9046&countryType=pt-BR): IAIndisponivel: gem": "2026-12-17T12:33:40.889469+00:00",
-  "[Novos/Retornando] Sua Chance Chegou! Entre para uma Guilda e Ganhe Presentes (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9049&country": "2026-12-17T12:33:40.889469+00:00",
-  "[Presente do Banquete de Calpheon] Crepúsculo do Fim (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9048&countryType=pt-BR): IAIndisponiv": "2026-12-17T12:33:40.889469+00:00",
-  "[Promoção de Inverno] Ofertas de Pacotes e Kits (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9023&countryType=pt-BR): IAIndisponivel: g": "2026-12-17T12:33:40.889469+00:00",
-  "evento sem data de fim reconhecida (sem contagem e sem lembrete): [Presente do Banquete de Calpheon] Crepúsculo do Fim -> '2027-07-23T23:59'": "2026-12-17T13:00:34.950441+00:00"
+  "Notas da Atualização – 19 de dezembro de 2026 (qui.) (https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9088&countryType=pt-BR): IAIndisponiv": "2026-12-24T08:00:40.887095+00:00"
  },
  "eventos": {
   "8935": {
@@ -82,6 +74,36 @@
    "lembrado": false,
    "titulo": "[Despertar de Agent] Provação do Ceifador",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9059&countryType=pt-BR"
+  },
+  "9100": {
+   "fim": "2027-01-07T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "[100 Milhões de KRW] Doe por um Futuro Mais Brilhante!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9100&countryType=pt-BR"
+  },
+  "9101": {
+   "fim": "2027-01-07T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Surpresa da Lara para o Festival de Inverno",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9101&countryType=pt-BR"
+  },
+  "9102": {
+   "fim": "2027-01-21T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Alce Voo com as Asas do Crepúsculo!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9102&countryType=pt-BR"
+  },
+  "9103": {
+   "fim": "2027-01-10T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "Espólios do Ceifador - Semana 1",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9103&countryType=pt-BR"
+  },
+  "9104": {
+   "fim": "2027-01-07T02:59:00+00:00",
+   "lembrado": false,
+   "titulo": "Recompensas Triplas de Vell e Garmoth",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9104&countryType=pt-BR"
   }
  },
  "previews": [
@@ -188,7 +210,7 @@
   "번갯불 흔적",
   "산호 돌멘게"
  ],
- "ultimo_patch_sa": "2026-12-16T18:21:00+00:00",
+ "ultimo_patch_sa": "2026-12-24T06:00:00+00:00",
  "vistos": {
   "globallab": [
    "20086",
@@ -310,7 +332,12 @@
    "9051",
    "9052",
    "9059",
-   "9053"
+   "9053",
+   "9100",
+   "9101",
+   "9102",
+   "9103",
+   "9104"
   ],
   "sa_loja": [
    "8918",
@@ -340,7 +367,8 @@
    "8952",
    "9001",
    "9028",
-   "9050"
+   "9050",
+   "9078"
   ],
   "sea": [
    "34780",
