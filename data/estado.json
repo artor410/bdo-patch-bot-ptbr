@@ -116,6 +116,12 @@
    "lembrado": false,
    "titulo": "Arena Solare: O Retorno da Confusão em Grupo!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9106&countryType=pt-BR"
+  },
+  "9112": {
+   "fim": "2027-02-04T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Um Sopro de Ar Fresco com Novos Membros na Guilda!",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9112&countryType=pt-BR"
   }
  },
  "previews": [
@@ -390,7 +396,8 @@
    "9103",
    "9104",
    "9105",
-   "9106"
+   "9106",
+   "9112"
   ],
   "sa_loja": [
    "8918",
