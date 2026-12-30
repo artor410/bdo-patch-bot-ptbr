@@ -41,7 +41,7 @@
   },
   "9047": {
    "fim": "2026-12-31T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "TURBINE! Hot Time do Banquete de Calpheon",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9047&countryType=pt-BR"
   },
@@ -53,7 +53,7 @@
   },
   "9051": {
    "fim": "2026-12-31T06:00:00+00:00",
-   "lembrado": false,
+   "lembrado": true,
    "titulo": "Espírito Natalino em Velia!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9051&countryType=pt-BR"
   },
