@@ -499,6 +499,230 @@
       "pt": "Laurau",
       "tipo": "chefe",
       "evidencia": "Notas da Atualização – 05 de novembro de 2026 (qui.): [Semanal] Subjugação de Laurau"
+    },
+    {
+      "ko": "금수랑",
+      "en": "Tamer",
+      "pt": "Domadora",
+      "tipo": "classe",
+      "evidencia": "Na Sucessão da Domadora, aumentamos o dano acumulado"
+    },
+    {
+      "ko": "격투가",
+      "en": "Striker",
+      "pt": "Lutador",
+      "tipo": "classe",
+      "evidencia": "O Despertar do Lutador permite uma grande variedade de combos"
+    },
+    {
+      "ko": "커세어",
+      "en": "Corsair",
+      "pt": "Corsária",
+      "tipo": "classe",
+      "evidencia": "Embora tenhamos aumentado o dano das principais habilidades da Corsária"
+    },
+    {
+      "ko": "다크나이트",
+      "en": "Dark Knight",
+      "pt": "Cavaleira das Trevas",
+      "tipo": "classe",
+      "evidencia": "ao equipar os Chapéus [Cavaleira das Trevas] Rosa Negra"
+    },
+    {
+      "ko": "도사",
+      "en": "Dusa",
+      "pt": "Do-Sa",
+      "tipo": "classe",
+      "evidencia": "[Do-Sa] Correção do erro no qual o personagem não mudava"
+    },
+    {
+      "ko": "레인저",
+      "en": "Ranger",
+      "pt": "Caçadora",
+      "tipo": "classe",
+      "evidencia": "ao equipar os Elmos [Caçadora] Celestial e Oblivion."
+    },
+    {
+      "ko": "아그리스",
+      "en": "Agris",
+      "pt": "Agris",
+      "tipo": "chefe",
+      "evidencia": "A capacidade do Espantalho de Treino é semelhante à de Agris"
+    },
+    {
+      "ko": "리아피나",
+      "en": "Ryfina",
+      "pt": "Lyfina",
+      "tipo": "monstro",
+      "evidencia": "quando o monstro Lyfina, do Abismo Imortal, acumula energia"
+    },
+    {
+      "ko": "제미 드리커",
+      "en": "Jamey Drucker",
+      "pt": "Jemy Driker",
+      "tipo": "npc",
+      "evidencia": "com Jemy Driker [Treinamento do Espírito Negro]"
+    },
+    {
+      "ko": "허수아비 교보재 소환서",
+      "en": "Training Dummy Summon Scroll",
+      "pt": "Pergaminho de Invocação de Espantalho de Treino",
+      "tipo": "item",
+      "evidencia": "Adição de Pergaminho de Invocação de Espantalho de Treino."
+    },
+    {
+      "ko": "실전 교관 소환서",
+      "en": "Sparring Instructor Summon Scroll",
+      "pt": "Pergaminho de Invocação de Instrutor de Combate",
+      "tipo": "item",
+      "evidencia": "Adição de Pergaminho de Invocação de Instrutor de Combate."
+    },
+    {
+      "ko": "황해도",
+      "en": "Hwanghae",
+      "pt": "Hwang-Hae",
+      "tipo": "local",
+      "evidencia": "Espólio do Ceifador Semana 2: Hwang-Hae"
+    },
+    {
+      "ko": "샤카투의 인장",
+      "en": "Shakatu's Seal",
+      "pt": "Selo de Shakatu",
+      "tipo": "item",
+      "evidencia": "O Selo de Shakatu 2027 chegou!"
+    },
+    {
+      "ko": "무들 원조 국밥",
+      "en": "Moodle Gukbap",
+      "pt": "Gukbap de Mu-Duh",
+      "tipo": "item",
+      "evidencia": "Especial: Gukbap de Mu-Duh"
+    },
+    {
+      "ko": "달벌 원조 국밥",
+      "en": "Dalbeol Gukbap",
+      "pt": "Gukbap de Dhal-Bohl",
+      "tipo": "item",
+      "evidencia": "Especial: Gukbap de Dhal-Bohl"
+    },
+    {
+      "ko": "볏골 원조 국밥",
+      "en": "Byeot County Gukbap",
+      "pt": "Gukbap do Concelho Byot",
+      "tipo": "item",
+      "evidencia": "Especial: Gukbap do Concelho Byot"
+    },
+    {
+      "ko": "북포 원조 국밥",
+      "en": "Bukpo Gukbap",
+      "pt": "Gukbap do Porto Norte",
+      "tipo": "item",
+      "evidencia": "Gukbap do Porto Norte"
+    },
+    {
+      "ko": "육조 원조 국밥",
+      "en": "Yukjo Gukbap",
+      "pt": "Gukbap de Yukjo",
+      "tipo": "item",
+      "evidencia": "Gukbap de Yukjo"
+    },
+    {
+      "ko": "운종 원조 국밥",
+      "en": "Unjongga Gukbap",
+      "pt": "Gukbap de Unjong",
+      "tipo": "item",
+      "evidencia": "Gukbap de Unjong"
+    },
+    {
+      "ko": "주모의 비법 장",
+      "en": "Auntie's Secret Paste",
+      "pt": "Pasta Secreta da Tia",
+      "tipo": "item",
+      "evidencia": "Pasta Secreta da Tia x1"
+    },
+    {
+      "ko": "사골 육수",
+      "en": "Beef Stock",
+      "pt": "Caldo de Ossos",
+      "tipo": "item",
+      "evidencia": "Caldo de Ossos x2"
+    },
+    {
+      "ko": "그믐달 전투 인장",
+      "en": "Old Moon Combat Seal",
+      "pt": "Selo de Combate da Lua Minguante",
+      "tipo": "item",
+      "evidencia": "[Guilda] Selo de Combate da Lua Minguante"
+    },
+    {
+      "ko": "그믐달 생활 인장",
+      "en": "Old Moon Life Seal",
+      "pt": "Selo de Vida da Lua Minguante",
+      "tipo": "item",
+      "evidencia": "[Guilda] Selo de Vida da Lua Minguante"
+    },
+    {
+      "ko": "괴수잡이 포탄",
+      "en": "Monsterbane Cannonball",
+      "pt": "Balas de Canhão Anti-Monstro",
+      "tipo": "item",
+      "evidencia": "ao obter Balas de Canhão Anti-Monstro com os itens"
+    },
+    {
+      "ko": "아르샤의 창",
+      "en": "Arena of Arsha",
+      "pt": "Arena de Arsha",
+      "tipo": "sistema",
+      "evidencia": "Palácio do Mar, Arena de Arsha, Arena Solare"
+    },
+    {
+      "ko": "붉은 전장",
+      "en": "Red Battlefield",
+      "pt": "Campo de Batalha Vermelho",
+      "tipo": "sistema",
+      "evidencia": "Campo de Batalha Vermelho, Abismo Imortal"
+    },
+    {
+      "ko": "푸른 전장",
+      "en": "Blue Battlefield",
+      "pt": "Campo de Batalha Azul",
+      "tipo": "sistema",
+      "evidencia": "Guerra de Conquista, Campo de Batalha Azul ou Guerra das Rosas"
+    },
+    {
+      "ko": "그믐달 그랑프리",
+      "en": "Old Moon Grand Prix",
+      "pt": "Grand Prix da Lua Minguante",
+      "tipo": "sistema",
+      "evidencia": "Grand Prix da Lua Minguante, Atoraxion"
+    },
+    {
+      "ko": "에레테아의 망각",
+      "en": "Erethea's Limbo",
+      "pt": "Esquecimento de Erethea",
+      "tipo": "sistema",
+      "evidencia": "Magnus, Esquecimento de Erethea e Liga de Guilda"
+    },
+    {
+      "ko": "길드 리그",
+      "en": "Guild League",
+      "pt": "Liga de Guilda",
+      "tipo": "sistema",
+      "evidencia": "Esquecimento de Erethea e Liga de Guilda"
+    },
+    {
+      "ko": "장미전쟁",
+      "en": "War of the Roses",
+      "pt": "Guerra das Rosas",
+      "tipo": "sistema",
+      "evidencia": "Campo de Batalha Azul ou Guerra das Rosas em andamento"
+    },
+    {
+      "ko": "하스라 절벽",
+      "en": "Hasrah Cliff",
+      "pt": "Penhasco de Hasrah",
+      "tipo": "local",
+      "evidencia": "parte da topografia próxima ao Penhasco de Hasrah apresentava"
     }
   ]
 }
