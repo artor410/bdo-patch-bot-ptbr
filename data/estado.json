@@ -99,6 +99,12 @@
    "lembrado": false,
    "titulo": "Um Sopro de Ar Fresco com Novos Membros na Guilda!",
    "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9112&countryType=pt-BR"
+  },
+  "9133": {
+   "fim": "2027-01-14T06:00:00+00:00",
+   "lembrado": false,
+   "titulo": "Espólio do Ceifador Semana 2: Santuário Obscuro - Desafio Hwang-Hae",
+   "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9133&countryType=pt-BR"
   }
  },
  "previews": [
@@ -413,7 +419,8 @@
    "9104",
    "9105",
    "9106",
-   "9112"
+   "9112",
+   "9133"
   ],
   "sa_loja": [
    "8918",
@@ -444,7 +451,8 @@
    "9001",
    "9028",
    "9050",
-   "9078"
+   "9078",
+   "9115"
   ],
   "sea": [
    "34780",
